@@ -2,7 +2,7 @@
  "meta": {
   "project": "Gaskiya",
   "version": "v1.3.1",
-  "generated": "2026-11-28T06:32:56+01:00",
+  "generated": "2026-12-07T06:31:38+01:00",
   "country": "NG",
   "sources": [
    {
@@ -136,7 +136,16 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07"
  ],
  "items": [
   {
@@ -1019,6 +1028,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-11-29",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-11-30",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-12-01",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-12-02",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-12-03",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-12-04",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-12-05",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-12-06",
+     "p": 17787.5,
+     "n": 7,
+     "rejected": 14,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 24
+    },
+    {
+     "d": "2026-12-07",
      "p": 17787.5,
      "n": 7,
      "rejected": 14,
@@ -1941,6 +2031,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 61
+    },
+    {
+     "d": "2026-11-29",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-11-30",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-12-01",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-12-02",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-12-03",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-12-04",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-12-05",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-12-06",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
+    },
+    {
+     "d": "2026-12-07",
+     "p": 3735,
+     "n": 22,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 61
     }
    ]
   },
@@ -2824,6 +2995,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-11-29",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-11-30",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-12-01",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-12-02",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-12-03",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-12-04",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-12-05",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-12-06",
+     "p": 11258.34,
+     "n": 6,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 10
+    },
+    {
+     "d": "2026-12-07",
      "p": 11258.34,
      "n": 6,
      "rejected": 1,
@@ -3746,6 +3998,87 @@
      "method": "all",
      "chg": 0,
      "matched": 19
+    },
+    {
+     "d": "2026-11-29",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-11-30",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-12-01",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-12-02",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-12-03",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-12-04",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-12-05",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-12-06",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
+    },
+    {
+     "d": "2026-12-07",
+     "p": 767.5,
+     "n": 16,
+     "rejected": 3,
+     "method": "all",
+     "chg": 0,
+     "matched": 19
     }
    ]
   },
@@ -4611,6 +4944,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-11-29",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-11-30",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-12-01",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-12-02",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-12-05",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-12-06",
+     "p": 1171.43,
+     "n": 3,
+     "rejected": 0,
+     "method": "all",
+     "chg": 0,
+     "matched": 3
+    },
+    {
+     "d": "2026-12-07",
      "p": 1171.43,
      "n": 3,
      "rejected": 0,
@@ -5524,6 +5938,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 203
+    },
+    {
+     "d": "2026-11-29",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-11-30",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-12-01",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-12-02",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-12-03",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-12-04",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-12-06",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
+    },
+    {
+     "d": "2026-12-07",
+     "p": 4843.46,
+     "n": 48,
+     "rejected": 110,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 203
     }
    ]
   },
@@ -6422,6 +6917,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 75
+    },
+    {
+     "d": "2026-11-29",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-11-30",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-12-01",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-12-02",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-12-03",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-12-04",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-12-06",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
+    },
+    {
+     "d": "2026-12-07",
+     "p": 2325,
+     "n": 36,
+     "rejected": 12,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 75
     }
    ]
   },
@@ -7272,6 +7848,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-29",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-30",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-01",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-02",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-05",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-06",
+     "p": 1481.25,
+     "n": 2,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-07",
      "p": 1481.25,
      "n": 2,
      "rejected": 0,
@@ -8143,6 +8800,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-11-29",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-11-30",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-12-01",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-12-02",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-12-03",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-12-04",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-12-05",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-12-06",
+     "p": 195.34,
+     "n": 4,
+     "rejected": 10,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 17
+    },
+    {
+     "d": "2026-12-07",
      "p": 195.34,
      "n": 4,
      "rejected": 10,
@@ -9065,6 +9803,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 26
+    },
+    {
+     "d": "2026-11-29",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-11-30",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-12-01",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-12-02",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-12-03",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-12-04",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-12-05",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-12-06",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
+    },
+    {
+     "d": "2026-12-07",
+     "p": 7040,
+     "n": 10,
+     "rejected": 11,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 26
     }
    ]
   },
@@ -9948,6 +10767,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 5
+    },
+    {
+     "d": "2026-11-29",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-11-30",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-12-01",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-12-02",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-12-03",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-12-04",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-12-05",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-12-06",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
+    },
+    {
+     "d": "2026-12-07",
+     "p": 395,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 5
     }
    ]
   },
@@ -10801,6 +11701,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-29",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-30",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-01",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-02",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-05",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-06",
+     "p": 1475,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-07",
      "p": 1475,
      "n": 1,
      "rejected": 0,
@@ -11723,6 +12704,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 50
+    },
+    {
+     "d": "2026-11-29",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-11-30",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-12-01",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-12-02",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-12-03",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-12-04",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-12-05",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-12-06",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
+    },
+    {
+     "d": "2026-12-07",
+     "p": 10228.75,
+     "n": 18,
+     "rejected": 17,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 50
     }
    ]
   },
@@ -12612,6 +13674,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 22
+    },
+    {
+     "d": "2026-11-29",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-11-30",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-12-01",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-12-02",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-12-03",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-12-04",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-12-05",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-12-06",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
+    },
+    {
+     "d": "2026-12-07",
+     "p": 3875,
+     "n": 9,
+     "rejected": 5,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 22
     }
    ]
   },
@@ -13447,6 +14590,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-29",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-30",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-01",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-02",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-05",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-06",
+     "p": 11300,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-07",
      "p": 11300,
      "n": 1,
      "rejected": 0,
@@ -14351,6 +15575,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 28
+    },
+    {
+     "d": "2026-11-29",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-11-30",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-12-01",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-12-02",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-12-03",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-12-04",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-12-05",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-12-06",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
+    },
+    {
+     "d": "2026-12-07",
+     "p": 3104.29,
+     "n": 4,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 28
     }
    ]
   },
@@ -15204,6 +16509,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-29",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-11-30",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-01",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-02",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-03",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-04",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-06",
+     "p": 2147.06,
+     "n": 1,
+     "rejected": 0,
+     "method": "all",
+     "chg": null,
+     "matched": 0
+    },
+    {
+     "d": "2026-12-07",
      "p": 2147.06,
      "n": 1,
      "rejected": 0,
@@ -16126,6 +17512,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 14
+    },
+    {
+     "d": "2026-11-29",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-11-30",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-12-01",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-12-02",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-12-03",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-12-04",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-12-06",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
+    },
+    {
+     "d": "2026-12-07",
+     "p": 4162.5,
+     "n": 9,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 14
     }
    ]
   },
@@ -17037,6 +18504,87 @@
     {
      "d": "2026-11-28",
      "p": 1720,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-11-29",
+     "p": 1720,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-11-30",
+     "p": 1720,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-12-01",
+     "p": 1720,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-12-02",
+     "p": 1720,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1720,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1742.5,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-12-05",
+     "p": 1742.5,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-12-06",
+     "p": 1742.5,
+     "n": 44,
+     "rejected": 74,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 145
+    },
+    {
+     "d": "2026-12-07",
+     "p": 1742.5,
      "n": 44,
      "rejected": 74,
      "method": "staple_pack",
@@ -17958,6 +19506,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 52
+    },
+    {
+     "d": "2026-11-29",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-11-30",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-12-01",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-12-02",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-12-03",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-12-04",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-12-05",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-12-06",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
+    },
+    {
+     "d": "2026-12-07",
+     "p": 1080,
+     "n": 9,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 52
     }
    ]
   },
@@ -18856,6 +20485,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 39
+    },
+    {
+     "d": "2026-11-29",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-11-30",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-12-01",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-12-02",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-12-03",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-12-04",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-12-05",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-12-06",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
+    },
+    {
+     "d": "2026-12-07",
+     "p": 974.62,
+     "n": 3,
+     "rejected": 33,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 39
     }
    ]
   },
@@ -19748,6 +21458,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 6
+    },
+    {
+     "d": "2026-11-29",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-11-30",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-12-01",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-12-02",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-12-03",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-12-04",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-12-05",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-12-06",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
+    },
+    {
+     "d": "2026-12-07",
+     "p": 463,
+     "n": 3,
+     "rejected": 1,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 6
     }
    ]
   },
@@ -20631,6 +22422,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-11-29",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-11-30",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-12-01",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-12-02",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-12-03",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-12-04",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-12-05",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-12-06",
+     "p": 775,
+     "n": 19,
+     "rejected": 35,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 72
+    },
+    {
+     "d": "2026-12-07",
      "p": 775,
      "n": 19,
      "rejected": 35,
@@ -21553,6 +23425,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 68
+    },
+    {
+     "d": "2026-11-29",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-11-30",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-12-01",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-12-02",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-12-03",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-12-04",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-12-05",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-12-06",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
+    },
+    {
+     "d": "2026-12-07",
+     "p": 730,
+     "n": 25,
+     "rejected": 20,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 68
     }
    ]
   },
@@ -22469,6 +24422,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 65
+    },
+    {
+     "d": "2026-11-29",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-11-30",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-12-01",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-12-02",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-12-03",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-12-04",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-12-06",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
+    },
+    {
+     "d": "2026-12-07",
+     "p": 2245,
+     "n": 12,
+     "rejected": 45,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 65
     }
    ]
   },
@@ -23367,6 +25401,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 54
+    },
+    {
+     "d": "2026-11-29",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-11-30",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-12-01",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-12-02",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-12-03",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-12-04",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-12-05",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-12-06",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
+    },
+    {
+     "d": "2026-12-07",
+     "p": 455,
+     "n": 33,
+     "rejected": 21,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 54
     }
    ]
   },
@@ -24238,6 +26353,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-11-29",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-11-30",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-12-01",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-12-02",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-12-03",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-12-04",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-12-05",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-12-06",
+     "p": 893.75,
+     "n": 4,
+     "rejected": 3,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 7
+    },
+    {
+     "d": "2026-12-07",
      "p": 893.75,
      "n": 4,
      "rejected": 3,
@@ -25118,6 +27314,87 @@
     },
     {
      "d": "2026-11-28",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-11-29",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-11-30",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-12-01",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-12-02",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-12-03",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-12-04",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-12-05",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-12-06",
+     "p": 2125,
+     "n": 11,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 21
+    },
+    {
+     "d": "2026-12-07",
      "p": 2125,
      "n": 11,
      "rejected": 4,
@@ -26040,6 +28317,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 18
+    },
+    {
+     "d": "2026-11-29",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-11-30",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-12-01",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-12-02",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-12-03",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-12-04",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-12-05",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-12-06",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
+    },
+    {
+     "d": "2026-12-07",
+     "p": 4200,
+     "n": 9,
+     "rejected": 4,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 18
     }
    ]
   },
@@ -26920,6 +29278,87 @@
      "method": "staple_pack",
      "chg": 0,
      "matched": 9
+    },
+    {
+     "d": "2026-11-29",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-11-30",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-12-01",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-12-02",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-12-03",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-12-04",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-12-05",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-12-06",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
+    },
+    {
+     "d": "2026-12-07",
+     "p": 261.11,
+     "n": 5,
+     "rejected": 0,
+     "method": "staple_pack",
+     "chg": 0,
+     "matched": 9
     }
    ]
   }
@@ -27497,6 +29936,60 @@
   },
   {
    "d": "2026-11-28",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-11-29",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-11-30",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-12-01",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-12-02",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-12-03",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-12-04",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-12-05",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-12-06",
+   "v": 100,
+   "items": 30,
+   "matched": 26
+  },
+  {
+   "d": "2026-12-07",
    "v": 100,
    "items": 30,
    "matched": 26
@@ -28084,6 +30577,60 @@
    "official": 1361.23,
    "usdt": 1441.36,
    "spread_pct": 5.89
+  },
+  {
+   "d": "2026-11-29",
+   "official": 1363.1,
+   "usdt": 1442.57,
+   "spread_pct": 5.83
+  },
+  {
+   "d": "2026-11-30",
+   "official": 1359.91,
+   "usdt": 1444.35,
+   "spread_pct": 6.21
+  },
+  {
+   "d": "2026-12-01",
+   "official": 1370.89,
+   "usdt": 1445.7,
+   "spread_pct": 5.46
+  },
+  {
+   "d": "2026-12-02",
+   "official": 1366.7,
+   "usdt": 1445.39,
+   "spread_pct": 5.76
+  },
+  {
+   "d": "2026-12-03",
+   "official": 1361.68,
+   "usdt": 1444.71,
+   "spread_pct": 6.1
+  },
+  {
+   "d": "2026-12-04",
+   "official": 1366.17,
+   "usdt": 1445.03,
+   "spread_pct": 5.77
+  },
+  {
+   "d": "2026-12-05",
+   "official": 1369.03,
+   "usdt": 1453.4,
+   "spread_pct": 6.16
+  },
+  {
+   "d": "2026-12-06",
+   "official": 1365.57,
+   "usdt": 1455.25,
+   "spread_pct": 6.57
+  },
+  {
+   "d": "2026-12-07",
+   "official": 1363.64,
+   "usdt": 1460.89,
+   "spread_pct": 7.13
   }
  ],
  "official": [
@@ -28092,7 +30639,7 @@
    "label": "AGO (diesel) national average retail price",
    "unit": "litre",
    "tier": "B",
-   "as_of": "2026-11-28",
+   "as_of": "2026-12-07",
    "points": [
     {
      "d": "2026-08-13",
@@ -28472,6 +31019,42 @@
     },
     {
      "d": "2026-11-28",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-11-29",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-11-30",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-12-01",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-12-02",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-12-03",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-12-04",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-12-05",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-12-06",
+     "v": 3277.47
+    },
+    {
+     "d": "2026-12-07",
      "v": 3277.47
     }
    ]
@@ -28481,7 +31064,7 @@
    "label": "Cooking gas (LPG) 5kg refill national average",
    "unit": "5kg",
    "tier": "B",
-   "as_of": "2026-11-28",
+   "as_of": "2026-12-07",
    "points": [
     {
      "d": "2026-08-13",
@@ -28861,6 +31444,42 @@
     },
     {
      "d": "2026-11-28",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-11-29",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-11-30",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-12-01",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-12-02",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-12-03",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-12-04",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-12-05",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-12-06",
+     "v": 8706.93
+    },
+    {
+     "d": "2026-12-07",
      "v": 8706.93
     }
    ]
@@ -28870,7 +31489,7 @@
    "label": "Household kerosene national average retail price",
    "unit": "litre",
    "tier": "B",
-   "as_of": "2026-11-28",
+   "as_of": "2026-12-07",
    "points": [
     {
      "d": "2026-08-13",
@@ -29250,6 +31869,42 @@
     },
     {
      "d": "2026-11-28",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-11-29",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-11-30",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-12-01",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-12-02",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-12-03",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-12-04",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-12-05",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-12-06",
+     "v": 2971.94
+    },
+    {
+     "d": "2026-12-07",
      "v": 2971.94
     }
    ]
@@ -29259,7 +31914,7 @@
    "label": "PMS (petrol) national average retail price",
    "unit": "litre",
    "tier": "B",
-   "as_of": "2026-11-28",
+   "as_of": "2026-12-07",
    "points": [
     {
      "d": "2026-08-13",
@@ -29639,6 +32294,42 @@
     },
     {
      "d": "2026-11-28",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-11-29",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-11-30",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-12-01",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-12-02",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-12-03",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-12-04",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-12-05",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-12-06",
+     "v": 1596.25
+    },
+    {
+     "d": "2026-12-07",
      "v": 1596.25
     }
    ]
@@ -29648,7 +32339,7 @@
    "label": "Core inflation, year-on-year — reference period Oct-2026",
    "unit": "%",
    "tier": "B",
-   "as_of": "2026-11-28",
+   "as_of": "2026-12-07",
    "points": [
     {
      "d": "2026-08-13",
@@ -30028,6 +32719,42 @@
     },
     {
      "d": "2026-11-28",
+     "v": 10.78
+    },
+    {
+     "d": "2026-11-29",
+     "v": 10.78
+    },
+    {
+     "d": "2026-11-30",
+     "v": 10.78
+    },
+    {
+     "d": "2026-12-01",
+     "v": 10.78
+    },
+    {
+     "d": "2026-12-02",
+     "v": 10.78
+    },
+    {
+     "d": "2026-12-03",
+     "v": 10.78
+    },
+    {
+     "d": "2026-12-04",
+     "v": 10.78
+    },
+    {
+     "d": "2026-12-05",
+     "v": 10.78
+    },
+    {
+     "d": "2026-12-06",
+     "v": 10.78
+    },
+    {
+     "d": "2026-12-07",
      "v": 10.78
     }
    ]
@@ -30037,7 +32764,7 @@
    "label": "Food inflation, year-on-year — reference period Oct-2026",
    "unit": "%",
    "tier": "B",
-   "as_of": "2026-11-28",
+   "as_of": "2026-12-07",
    "points": [
     {
      "d": "2026-08-13",
@@ -30417,6 +33144,42 @@
     },
     {
      "d": "2026-11-28",
+     "v": 20.31
+    },
+    {
+     "d": "2026-11-29",
+     "v": 20.31
+    },
+    {
+     "d": "2026-11-30",
+     "v": 20.31
+    },
+    {
+     "d": "2026-12-01",
+     "v": 20.31
+    },
+    {
+     "d": "2026-12-02",
+     "v": 20.31
+    },
+    {
+     "d": "2026-12-03",
+     "v": 20.31
+    },
+    {
+     "d": "2026-12-04",
+     "v": 20.31
+    },
+    {
+     "d": "2026-12-05",
+     "v": 20.31
+    },
+    {
+     "d": "2026-12-06",
+     "v": 20.31
+    },
+    {
+     "d": "2026-12-07",
      "v": 20.31
     }
    ]
@@ -30426,7 +33189,7 @@
    "label": "All-items inflation, year-on-year — reference period Oct-2026",
    "unit": "%",
    "tier": "B",
-   "as_of": "2026-11-28",
+   "as_of": "2026-12-07",
    "points": [
     {
      "d": "2026-08-13",
@@ -30807,41 +33570,72 @@
     {
      "d": "2026-11-28",
      "v": 14.06
+    },
+    {
+     "d": "2026-11-29",
+     "v": 14.06
+    },
+    {
+     "d": "2026-11-30",
+     "v": 14.06
+    },
+    {
+     "d": "2026-12-01",
+     "v": 14.06
+    },
+    {
+     "d": "2026-12-02",
+     "v": 14.06
+    },
+    {
+     "d": "2026-12-03",
+     "v": 14.06
+    },
+    {
+     "d": "2026-12-04",
+     "v": 14.06
+    },
+    {
+     "d": "2026-12-05",
+     "v": 14.06
+    },
+    {
+     "d": "2026-12-06",
+     "v": 14.06
+    },
+    {
+     "d": "2026-12-07",
+     "v": 14.06
     }
    ]
   }
  ],
  "power": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-07",
   "channel": "online_retail",
   "geo": "NG · online listings — not an offline national market",
-  "models": 87,
-  "cohorts": 18,
+  "models": 82,
+  "cohorts": 16,
   "classes": [
    {
     "key": "generator",
-    "n": 72,
-    "median": 73108.54
+    "n": 55,
+    "median": 71111.11
    },
    {
     "key": "inverter",
-    "n": 75,
-    "median": 32666.67
+    "n": 78,
+    "median": 33000
    },
    {
     "key": "battery",
-    "n": 10,
-    "median": 174854.16
+    "n": 9,
+    "median": 175000
    },
    {
     "key": "charge_ctrl",
     "n": 1,
     "median": 3416.67
-   },
-   {
-    "key": "solar_panel",
-    "n": 2,
-    "median": 800
    }
   ],
   "file": "power.json"
@@ -31934,6 +34728,105 @@
    },
    {
     "d": "2026-11-28",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-11-29",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-11-30",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-12-01",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-12-02",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-12-03",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-12-04",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-12-05",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-12-06",
+    "cost": null,
+    "priced": 18,
+    "of": 21,
+    "missing": [
+     "noodles",
+     "palm_oil",
+     "seasoning"
+    ]
+   },
+   {
+    "d": "2026-12-07",
     "cost": null,
     "priced": 18,
     "of": 21,
