@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-23",
  "diagnostics": {
-  "total": 197,
-  "withBrand": 128,
-  "withModel": 29,
+  "total": 183,
+  "withBrand": 113,
+  "withModel": 24,
   "withVoltage": 62,
-  "withTopology": 50
+  "withTopology": 51
  },
  "channel": "online_retail",
  "geo": "NG · online listings — not an offline national market",
@@ -22,17 +22,17 @@
     "topology": null
    },
    "price": {
-    "n": 22,
-    "median": 320000,
-    "p25": 250000,
-    "p75": 360000,
+    "n": 23,
+    "median": 400000,
+    "p25": 350000,
+    "p75": 450000,
     "confidence": "band"
    },
    "normalized": {
-    "n": 22,
-    "median": 71111.11,
-    "p25": 55555.56,
-    "p75": 80000,
+    "n": 23,
+    "median": 88888.89,
+    "p25": 77777.78,
+    "p75": 100000,
     "confidence": "band"
    },
    "brands": [
@@ -49,65 +49,65 @@
      "basis": "asking_price"
     },
     {
-     "name": "Original 4.5kva Manual Generator ",
-     "price": 250000,
-     "unit": 55555.56,
-     "url": "https://www.jumia.com.ng/original-4.5kva-manual-generator-elepaq-mpg12034294.html",
-     "sku": "EL479GP81U07ZNAFAMZ",
+     "name": "4.5kva Manuel start generator ",
+     "price": 230000,
+     "unit": 51111.11,
+     "url": "https://www.jumia.com.ng/elepaq-4.5kva-manuel-start-generator-419486736.html",
+     "sku": "EL479GP7O4623NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5kva Original Manual Start Generator ",
-     "price": 250000,
-     "unit": 55555.56,
-     "url": "https://www.jumia.com.ng/4.5kva-original-manual-start-generator-elepaq-mpg12032048.html",
-     "sku": "EL479GP7W0LN3NAFAMZ",
+     "name": " 4.5KVA Key Start Generator - SV7800E2",
+     "price": 320000,
+     "unit": 71111.11,
+     "url": "https://www.jumia.com.ng/4.5kva-key-start-generator-sv7800e2-elepaq-mpg11963305.html",
+     "sku": "EL479GP7KZX33NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5kva Original Manual Start Generator ",
-     "price": 250000,
-     "unit": 55555.56,
-     "url": "https://www.jumia.com.ng/4.5kva-original-manual-start-generator-elepaq-mpg12031510.html",
-     "sku": "EL479GP6PFOGFNAFAMZ",
+     "name": "Elepaq, 4.5KVA Key Start Generator - SV7800E2",
+     "price": 340000,
+     "unit": 75555.56,
+     "url": "https://www.jumia.com.ng/elepaq-4.5kva-key-start-generator-sv7800e2-elepaq-mpg12099991.html",
+     "sku": "EL479GP7QY622NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5kva Original Manual Generator ",
-     "price": 250000,
-     "unit": 55555.56,
-     "url": "https://www.jumia.com.ng/elepaq-4.5kva-original-manual-generator-419980844.html",
-     "sku": "EL479GP7CTSTBNAFAMZ",
+     "name": "Elepaq. 4.5KVA Key Start Generator - SV7800E2",
+     "price": 340000,
+     "unit": 75555.56,
+     "url": "https://www.jumia.com.ng/elepaq-elepaq.-4.5kva-key-start-generator-sv7800e2-420468294.html",
+     "sku": "EL479GP7FHRLUNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5kva Original Manual Generator ",
-     "price": 250000,
-     "unit": 55555.56,
-     "url": "https://www.jumia.com.ng/elepaq-4.5kva-original-manual-generator-419980825.html",
-     "sku": "EL479GP7HL9NJNAFAMZ",
+     "name": "Elepaq, 4.5KVA Key Start Generator - SV7800E2",
+     "price": 340000,
+     "unit": 75555.56,
+     "url": "https://www.jumia.com.ng/elepaq-elepaq-4.5kva-key-start-generator-sv7800e2-420472583.html",
+     "sku": "EL479GP7935WQNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5KVA Key Start Generator - SV7800E2 100% Copper",
-     "price": 309500,
-     "unit": 68777.78,
-     "url": "https://www.jumia.com.ng/elepaq-4.5kva-key-start-generator-sv7800e2-100-copper-420286900.html",
-     "sku": "EL479GP6MQ51MNAFAMZ",
+     "name": "4.5KVA Key Start Generator - SV8500E2 100% Copper",
+     "price": 350000,
+     "unit": 77777.78,
+     "url": "https://www.jumia.com.ng/elepaq-4.5kva-key-start-generator-sv8500e2-100-copper-418528348.html",
+     "sku": "EL479GP80DZZPNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5KVA Key Start Generator SV8500E2 100% Copper",
-     "price": 310000,
-     "unit": 68888.89,
-     "url": "https://www.jumia.com.ng/elepaq-4.5kva-key-start-generator-sv8500e2-100-copper-420286867.html",
-     "sku": "EL479GP7VWXUYNAFAMZ",
+     "name": "4.5KVA SV7800E2 Generator Key Good Quality",
+     "price": 400000,
+     "unit": 88888.89,
+     "url": "https://www.jumia.com.ng/elepaq-4.5kva-sv7800e2-generator-key-good-quality-418615788.html",
+     "sku": "EL479GP82ZN7LNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -125,18 +125,18 @@
     "topology": null
    },
    "price": {
-    "n": 8,
+    "n": 9,
     "median": 34000,
-    "p25": null,
-    "p75": null,
-    "confidence": "median"
+    "p25": 33900,
+    "p75": 35000,
+    "confidence": "band"
    },
    "normalized": {
-    "n": 8,
+    "n": 9,
     "median": 34000,
-    "p25": null,
-    "p75": null,
-    "confidence": "median"
+    "p25": 33900,
+    "p75": 35000,
+    "confidence": "band"
    },
    "brands": [
     "generic"
@@ -146,7 +146,7 @@
      "name": "Inverter Without Charger - 1000watts",
      "price": 23800,
      "unit": 23800,
-     "url": "https://www.jumia.com.ng/generic-inverter-without-charger-1000watts-420597174.html",
+     "url": "https://www.jumia.com.ng/inverter-without-charger-1000watts-generic-mpg12131002.html",
      "sku": "GE779GP7E8LWUNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
@@ -229,14 +229,14 @@
    },
    "price": {
     "n": 7,
-    "median": 57900,
+    "median": 55500,
     "p25": null,
     "p75": null,
     "confidence": "median"
    },
    "normalized": {
     "n": 7,
-    "median": 19300,
+    "median": 18500,
     "p25": null,
     "p75": null,
     "confidence": "median"
@@ -260,6 +260,15 @@
      "unit": 16966.67,
      "url": "https://www.jumia.com.ng/generic-3000w-solar-power-inverter-with-reverse-battery-polarity-protection-418493679.html",
      "sku": "GE779GP88A52XNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "3000Watts Power Inverter",
+     "price": 55000,
+     "unit": 18333.33,
+     "url": "https://www.jumia.com.ng/3000watts-power-inverter-generic-mpg12023629.html",
+     "sku": "GE779GP89EDMFNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
@@ -298,13 +307,89 @@
      "sku": "GE779GP70I2W7NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|generic|nomodel|2kva|nov|notopo",
+   "cls": "inverter",
+   "spec": {
+    "brand": "generic",
+    "model_line": null,
+    "rating": 2,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 6,
+    "median": 43000,
+    "p25": null,
+    "p75": null,
+    "confidence": "median"
+   },
+   "normalized": {
+    "n": 6,
+    "median": 21500,
+    "p25": null,
+    "p75": null,
+    "confidence": "median"
+   },
+   "brands": [
+    "generic"
+   ],
+   "receipts": [
+    {
+     "name": "2000 Watts Power Inverter With Inbuilt 20 Amps Battery Charger",
+     "price": 4800,
+     "unit": 2400,
+     "url": "https://www.jumia.com.ng/generic-2000-watts-power-inverter-with-inbuilt-20-amps-battery-charger-415460329.html",
+     "sku": "GE779GP853U37NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
     },
     {
-     "name": "3000watts Inverter & 20ah Solar Charge Controller Combo",
-     "price": 64500,
+     "name": "2000watts Solar Power Inverter ",
+     "price": 41999,
+     "unit": 20999.5,
+     "url": "https://www.jumia.com.ng/generic-2000watts-solar-power-inverter-419806292.html",
+     "sku": "GE779GP73KJTNNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "2000watts Solar Power Inverter 2000w inverter",
+     "price": 43000,
      "unit": 21500,
-     "url": "https://www.jumia.com.ng/generic-3000watts-inverter-20ah-solar-charge-controller-combo-413924858.html",
-     "sku": "GE779GP819ASZNAFAMZ",
+     "url": "https://www.jumia.com.ng/generic-2000watts-solar-power-inverter-2000w-inverter-419760787.html",
+     "sku": "GE779GP7X0CIVNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "2000watts Solar Power Inverter",
+     "price": 43000,
+     "unit": 21500,
+     "url": "https://www.jumia.com.ng/generic-2000watts-solar-power-inverter-419761515.html",
+     "sku": "GE779GP7GTKL3NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "2000W Solar Power Inverter With Digital Display",
+     "price": 45000,
+     "unit": 22500,
+     "url": "https://www.jumia.com.ng/generic-2000w-solar-power-inverter-with-digital-display-401267077.html",
+     "sku": "GE779GP7W1ECYNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "2000 Watts Power Inverter With Inbuilt 20 Amps Battery Charger",
+     "price": 60000,
+     "unit": 30000,
+     "url": "https://www.jumia.com.ng/generic-2000-watts-power-inverter-with-inbuilt-20-amps-battery-charger-419706412.html",
+     "sku": "GE779GP6YXD87NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -446,7 +531,7 @@
      "name": "2000w inverter with Digital Dispaly With 20A Inbuilt Charger 12V",
      "price": 55000,
      "unit": 27500,
-     "url": "https://www.jumia.com.ng/2000w-inverter-with-digital-dispaly-with-20a-inbuilt-charger-12v-generic-mpg12129518.html",
+     "url": "https://www.jumia.com.ng/2000w-inverter-with-digital-dispaly-with-20a-inbuilt-charger-12v-generic-mpg12129614.html",
      "sku": "GE779GP7PHI2INAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
@@ -493,14 +578,14 @@
    },
    "price": {
     "n": 6,
-    "median": 509750,
+    "median": 520000,
     "p25": null,
     "p75": null,
     "confidence": "median"
    },
    "normalized": {
     "n": 6,
-    "median": 92681.82,
+    "median": 94545.45,
     "p25": null,
     "p75": null,
     "confidence": "median"
@@ -528,15 +613,6 @@
      "basis": "asking_price"
     },
     {
-     "name": "FPG4800E2 - 100% Copper 5.5KVA Key Start Generator",
-     "price": 499500,
-     "unit": 90818.18,
-     "url": "https://www.jumia.com.ng/sumec-firman-fpg4800e2-100-copper-5.5kva-key-start-generator-419801246.html",
-     "sku": "BR747GP7ODNEZNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
      "name": " FPG4800E2 5.5KVA Key Starter Generator, COPPER COIL",
      "price": 520000,
      "unit": 94545.45,
@@ -555,154 +631,20 @@
      "basis": "asking_price"
     },
     {
+     "name": "5.5kva Key Start Ecological Generator - ECO4990ES",
+     "price": 530000,
+     "unit": 96363.64,
+     "url": "https://www.jumia.com.ng/sumec-firman-5.5kva-key-start-ecological-generator-eco4990es-419842322.html",
+     "sku": "BR747GP6ZFVYZNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
      "name": "5.5kva Sumec Key Start Generator 100% Copper",
      "price": 575000,
      "unit": 104545.45,
      "url": "https://www.jumia.com.ng/sumec-firman-5.5kva-sumec-key-start-generator-100-copper-420434615.html",
      "sku": "BR747GP7GWAA2NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|senwei|nomodel|4.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "senwei",
-    "model_line": null,
-    "rating": 4.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 5,
-    "median": 300000,
-    "p25": null,
-    "p75": null,
-    "confidence": "median"
-   },
-   "normalized": {
-    "n": 5,
-    "median": 66666.67,
-    "p25": null,
-    "p75": null,
-    "confidence": "median"
-   },
-   "brands": [
-    "senwei"
-   ],
-   "receipts": [
-    {
-     "name": "4.5 KVA Key Starter Low Noise Generator-Full Coil-SV6200E2",
-     "price": 260925,
-     "unit": 57983.33,
-     "url": "https://www.jumia.com.ng/senwei-4.5-kva-key-starter-low-noise-generator-full-coil-sv6200e2-253280120.html",
-     "sku": "SE859GP3CBVPNNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "Powerful 4.5KVA Key Starter Low Noise Generator - SV6200E2",
-     "price": 278950,
-     "unit": 61988.89,
-     "url": "https://www.jumia.com.ng/senwei-powerful-4.5kva-key-starter-low-noise-generator-sv6200e2-419776640.html",
-     "sku": "SE859GP6OXFNZNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "SV6200E2 4.5 KVA Key Starter Low Noise Generator-Full Coil",
-     "price": 300000,
-     "unit": 66666.67,
-     "url": "https://www.jumia.com.ng/senwei-sv6200e2-4.5-kva-key-starter-low-noise-generator-full-coil-419040632.html",
-     "sku": "SE859GP707B0BNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "4.5 KVA Key Starter Low Noise Generator-Full Coil-SV6200E2",
-     "price": 350000,
-     "unit": 77777.78,
-     "url": "https://www.jumia.com.ng/senwei-4.5-kva-key-starter-low-noise-generator-full-coil-sv6200e2-420287146.html",
-     "sku": "SE859GP7OCY6YNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "4.5 KVA Key Starter Low Noise Generator-Full Coil-SV6200E2",
-     "price": 350000,
-     "unit": 77777.78,
-     "url": "https://www.jumia.com.ng/4.5-kva-key-starter-low-noise-generator-full-coil-sv6200e2-senwei-mpg11495877.html",
-     "sku": "SE859GP7Z7TMLNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "inverter|generic|nomodel|2kva|nov|notopo",
-   "cls": "inverter",
-   "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 2,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 4,
-    "median": 44000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 4,
-    "median": 22000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "2000watts Solar Power Inverter 2000w inverter",
-     "price": 43000,
-     "unit": 21500,
-     "url": "https://www.jumia.com.ng/generic-2000watts-solar-power-inverter-2000w-inverter-419760787.html",
-     "sku": "GE779GP7X0CIVNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "2000watts Solar Power Inverter",
-     "price": 43000,
-     "unit": 21500,
-     "url": "https://www.jumia.com.ng/generic-2000watts-solar-power-inverter-419761515.html",
-     "sku": "GE779GP7GTKL3NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "2000W Solar Power Inverter With Digital Display",
-     "price": 45000,
-     "unit": 22500,
-     "url": "https://www.jumia.com.ng/generic-2000w-solar-power-inverter-with-digital-display-401267077.html",
-     "sku": "GE779GP7W1ECYNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "2000 Watts Power Inverter With Inbuilt 20 Amps Battery Charger",
-     "price": 69500,
-     "unit": 34750,
-     "url": "https://www.jumia.com.ng/generic-2000-watts-power-inverter-with-inbuilt-20-amps-battery-charger-413926921.html",
-     "sku": "GE779GP6TV88JNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -720,18 +662,18 @@
     "topology": null
    },
    "price": {
-    "n": 4,
-    "median": 78500,
+    "n": 5,
+    "median": 84000,
     "p25": null,
     "p75": null,
-    "confidence": "listings"
+    "confidence": "median"
    },
    "normalized": {
-    "n": 4,
-    "median": 19625,
+    "n": 5,
+    "median": 21000,
     "p25": null,
     "p75": null,
-    "confidence": "listings"
+    "confidence": "median"
    },
    "brands": [
     "generic"
@@ -766,10 +708,86 @@
     },
     {
      "name": "4000w solar power inverter with 20A inbuilt charger and digital display",
+     "price": 85000,
+     "unit": 21250,
+     "url": "https://www.jumia.com.ng/generic-4000w-solar-power-inverter-with-20a-inbuilt-charger-and-digital-display-420147003.html",
+     "sku": "GE779GP741ZAUNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "4000w solar power inverter with 20A inbuilt charger and digital display",
      "price": 90000,
      "unit": 22500,
      "url": "https://www.jumia.com.ng/generic-4000w-solar-power-inverter-with-20a-inbuilt-charger-and-digital-display-420102305.html",
      "sku": "GE779GP7G3X7QNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|generic|nomodel|1kva|12v|pure_sine",
+   "cls": "inverter",
+   "spec": {
+    "brand": "generic",
+    "model_line": null,
+    "rating": 1,
+    "unit": "kVA",
+    "voltage": 12,
+    "topology": "pure_sine"
+   },
+   "price": {
+    "n": 4,
+    "median": 45500,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 4,
+    "median": 45500,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "generic"
+   ],
+   "receipts": [
+    {
+     "name": "Car/Solar pure Sine Wave Inverter 1000w - 12V",
+     "price": 43000,
+     "unit": 43000,
+     "url": "https://www.jumia.com.ng/generic-carsolar-pure-sine-wave-inverter-1000w-12v-420722094.html",
+     "sku": "GE779GP7FC44UNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "Car/Solar pure Sine Wave Inverter 1000w 12V",
+     "price": 45000,
+     "unit": 45000,
+     "url": "https://www.jumia.com.ng/carsolar-pure-sine-wave-inverter-1000w-12v-generic-mpg12126034.html",
+     "sku": "GE779GP6XH3ZINAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "1000watt car/Pure Sine Wave inverter with Display - 12v",
+     "price": 46000,
+     "unit": 46000,
+     "url": "https://www.jumia.com.ng/generic-1000watt-carpure-sine-wave-inverter-with-display-12v-420722788.html",
+     "sku": "GE779GP82Z0UMNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "1000watt car/Pure Sine Wave inverter - 12v",
+     "price": 48000,
+     "unit": 48000,
+     "url": "https://www.jumia.com.ng/generic-1000watt-carpure-sine-wave-inverter-12v-420722786.html",
+     "sku": "GE779GP7R2CR2NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -787,14 +805,14 @@
     "topology": null
    },
    "price": {
-    "n": 4,
+    "n": 3,
     "median": 26000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
-    "n": 4,
+    "n": 3,
     "median": 17333.33,
     "p25": null,
     "p75": null,
@@ -830,149 +848,15 @@
      "sku": "GE779GP7C0152NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
-    },
-    {
-     "name": "Solar Inverter With Anti Reverse Battery Protection - 1500W 12v 220v",
-     "price": 34999,
-     "unit": 23332.67,
-     "url": "https://www.jumia.com.ng/generic-solar-inverter-with-anti-reverse-battery-protection-1500w-12v-220v-420101341.html",
-     "sku": "GE779GP6UO3PYNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
     }
    ]
   },
   {
-   "key": "generator|elepaq|sv6800|4.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": "SV6800",
-    "rating": 4.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 4,
-    "median": 351000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 4,
-    "median": 78000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "Powerful 4.5kva manual NOT CONSTANT Generator - SV6800",
-     "price": 245000,
-     "unit": 54444.44,
-     "url": "https://www.jumia.com.ng/elepaq-powerful-4.5kva-manual-not-constant-generator-sv6800-419837231.html",
-     "sku": "EL479GP6U1W6BNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": " SV6800 4.5KVA Manual Start Not Constant Generator- Strong Quality",
-     "price": 350000,
-     "unit": 77777.78,
-     "url": "https://www.jumia.com.ng/elepaq-sv6800-4.5kva-manual-start-not-constant-generator-strong-quality-418787630.html",
-     "sku": "EL479GP6OC8JHNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "Constant 4.5kva manual start Generator - SV6800",
-     "price": 352000,
-     "unit": 78222.22,
-     "url": "https://www.jumia.com.ng/elepaq-constant-4.5kva-manual-start-generator-sv6800-419825393.html",
-     "sku": "EL479GP79KUUZNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "4.5KVA GENERATOR (SV6800) MANUAL STARTER WITH 100%COPPER COIL",
-     "price": 395000,
-     "unit": 87777.78,
-     "url": "https://www.jumia.com.ng/elepaq-4.5kva-generator-sv6800-manual-starter-with-100copper-coil-419552082.html",
-     "sku": "EL479GP72U2NRNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|nomodel|3.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": null,
-    "rating": 3.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 3,
-    "median": 35900,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 3,
-    "median": 10257.14,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "100% High Performance Constant 3.5KVA Manual Generator - EC5800CX",
-     "price": 359,
-     "unit": 102.57,
-     "url": "https://www.jumia.com.ng/100-high-performance-constant-3.5kva-manual-generator-ec5800cx-elepaq-mpg12012530.html",
-     "sku": "EL479GP76HXQ7NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "100% High Performance Constant 3.5KVA Manual Generator - EC5800CX",
-     "price": 35900,
-     "unit": 10257.14,
-     "url": "https://www.jumia.com.ng/elepaq-100-high-performance-constant-3.5kva-manual-generator-ec5800cx-419777564.html",
-     "sku": "EL479GP7DVPMNNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": " Elepaq 3.5kva Key Start Generator - AC8000E2",
-     "price": 471471,
-     "unit": 134706,
-     "url": "https://www.jumia.com.ng/elepaq-elepaq-3.5kva-key-start-generator-ac8000e2-420142616.html",
-     "sku": "EL479GP7MU7FQNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|senwei|sv5200|4.5kva|nov|notopo",
+   "key": "generator|senwei|nomodel|4.5kva|nov|notopo",
    "cls": "generator",
    "spec": {
     "brand": "senwei",
-    "model_line": "SV5200",
+    "model_line": null,
     "rating": 4.5,
     "unit": "kVA",
     "voltage": null,
@@ -980,14 +864,14 @@
    },
    "price": {
     "n": 3,
-    "median": 210000,
+    "median": 880000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 3,
-    "median": 46666.67,
+    "median": 195555.56,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -997,87 +881,29 @@
    ],
    "receipts": [
     {
-     "name": "4.5KVA Manul Start Generator - Low Noise/SV5200",
-     "price": 210000,
-     "unit": 46666.67,
-     "url": "https://www.jumia.com.ng/4.5kva-manul-start-generator-low-noisesv5200-senwei-mpg12072114.html",
-     "sku": "SE859GP6MWS8QNAFAMZ",
+     "name": "(Senwei 4.5KVA Manual Start Generator - Low Noise Level)",
+     "price": 350000,
+     "unit": 77777.78,
+     "url": "https://www.jumia.com.ng/senwei-senwei-4.5kva-manual-start-generator-low-noise-level-419668028.html",
+     "sku": "SE859GP7Z0SGZNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5KVA Manul Start Generator - Low Noise/SV5200",
-     "price": 210000,
-     "unit": 46666.67,
-     "url": "https://www.jumia.com.ng/4.5kva-manul-start-generator-low-noisesv5200-senwei-mpg12073158.html",
-     "sku": "SE859GP70IRWINAFAMZ",
+     "name": "Senweii 4.5kva Manuel Starter Superb Generator- Sp7800",
+     "price": 880000,
+     "unit": 195555.56,
+     "url": "https://www.jumia.com.ng/senwei-senweii-4.5kva-manuel-starter-superb-generator-sp7800-420448290.html",
+     "sku": "SE859GP6RODV6NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": "4.5KVA Manul Start Generator SV5200. -Low Noise",
-     "price": 240000,
-     "unit": 53333.33,
-     "url": "https://www.jumia.com.ng/senwei-4.5kva-manul-start-generator-sv5200.-low-noise-418522808.html",
-     "sku": "SE859GP7Y9P2TNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|kemage|nomodel|5.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "kemage",
-    "model_line": null,
-    "rating": 5.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 3,
-    "median": 389950,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 3,
-    "median": 70900,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "kemage"
-   ],
-   "receipts": [
-    {
-     "name": "100% Copper 5.5kva Key Start Generator - KM4800E2 ",
-     "price": 389900,
-     "unit": 70890.91,
-     "url": "https://www.jumia.com.ng/kemage-100-copper-5.5kva-key-start-generator-km4800e2-419780179.html",
-     "sku": "KE229GP87YRLJNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "100% Copper 5.5kva Key Start Generator - KM4800E2 ",
-     "price": 389950,
-     "unit": 70900,
-     "url": "https://www.jumia.com.ng/100-copper-5.5kva-key-start-generator-km4800e2-kemage-mpg12038191.html",
-     "sku": "KE229GP7HVTA7NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "KM4000E2 5.5kva Generator 100% Copper",
-     "price": 450000,
-     "unit": 81818.18,
-     "url": "https://www.jumia.com.ng/kemage-km4000e2-5.5kva-generator-100-copper-419299840.html",
-     "sku": "KE229GP6P2EAJNAFAMZ",
+     "name": "4.5 KVA Key Starter Low Noise Generator-Full Coil-SV6200E2)",
+     "price": 1227500,
+     "unit": 272777.78,
+     "url": "https://www.jumia.com.ng/senwei-4.5-kva-key-starter-low-noise-generator-full-coil-sv6200e2-420553900.html",
+     "sku": "SE859GP6MPFTANAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -1096,14 +922,14 @@
    },
    "price": {
     "n": 2,
-    "median": 1071856.5,
+    "median": 1175281,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 2,
-    "median": 89321.38,
+    "median": 97940.09,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -1114,8 +940,8 @@
    "receipts": [
     {
      "name": "12Kva TS5 48V Hybrid Inverter",
-     "price": 1015497,
-     "unit": 84624.75,
+     "price": 1113483,
+     "unit": 92790.25,
      "url": "https://www.jumia.com.ng/cworth-energy-12kva-ts5-48v-hybrid-inverter-420252110.html",
      "sku": "CW780GP6MTI6QNAFAMZ",
      "channel": "online_retail",
@@ -1123,59 +949,10 @@
     },
     {
      "name": "12Kva 48V Hybrid Inverter",
-     "price": 1128216,
-     "unit": 94018,
+     "price": 1237079,
+     "unit": 103089.92,
      "url": "https://www.jumia.com.ng/cworth-energy-12kva-48v-hybrid-inverter-420250592.html",
      "sku": "CW780GP73PSC2NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "inverter|generic|nomodel|1kva|12v|pure_sine",
-   "cls": "inverter",
-   "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 1,
-    "unit": "kVA",
-    "voltage": 12,
-    "topology": "pure_sine"
-   },
-   "price": {
-    "n": 2,
-    "median": 45500,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 45500,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "Car/Solar pure Sine Wave Inverter 1000w 12V",
-     "price": 45000,
-     "unit": 45000,
-     "url": "https://www.jumia.com.ng/carsolar-pure-sine-wave-inverter-1000w-12v-generic-mpg12126034.html",
-     "sku": "GE779GP6XH3ZINAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "1000watt car/Pure Sine Wave inverter with Display - 12v",
-     "price": 46000,
-     "unit": 46000,
-     "url": "https://www.jumia.com.ng/generic-1000watt-carpure-sine-wave-inverter-with-display-12v-420722788.html",
-     "sku": "GE779GP82Z0UMNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -1231,55 +1008,6 @@
    ]
   },
   {
-   "key": "inverter|generic|nomodel|2kva|12v|hybrid",
-   "cls": "inverter",
-   "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 2,
-    "unit": "kVA",
-    "voltage": 12,
-    "topology": "hybrid"
-   },
-   "price": {
-    "n": 2,
-    "median": 304750,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 152375,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "2kva 12v Grovolt Hybrid Inverter",
-     "price": 299000,
-     "unit": 149500,
-     "url": "https://www.jumia.com.ng/generic-2kva-12v-grovolt-hybrid-inverter-420257280.html",
-     "sku": "GE779GP6R2R5UNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "SAKO 2kVA 12V Solar Off-Grid Hybrid Inverter E-SUN",
-     "price": 310500,
-     "unit": 155250,
-     "url": "https://www.jumia.com.ng/generic-sako-2kva-12v-solar-off-grid-hybrid-inverter-e-sun-420257274.html",
-     "sku": "GE779GP7EANR6NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
    "key": "inverter|generic|nomodel|1kva|12v|notopo",
    "cls": "inverter",
    "spec": {
@@ -1329,6 +1057,55 @@
    ]
   },
   {
+   "key": "inverter|generic|nomodel|2kva|12v|hybrid",
+   "cls": "inverter",
+   "spec": {
+    "brand": "generic",
+    "model_line": null,
+    "rating": 2,
+    "unit": "kVA",
+    "voltage": 12,
+    "topology": "hybrid"
+   },
+   "price": {
+    "n": 2,
+    "median": 304750,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 2,
+    "median": 152375,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "generic"
+   ],
+   "receipts": [
+    {
+     "name": "2kva 12v Grovolt Hybrid Inverter",
+     "price": 299000,
+     "unit": 149500,
+     "url": "https://www.jumia.com.ng/generic-2kva-12v-grovolt-hybrid-inverter-420257280.html",
+     "sku": "GE779GP6R2R5UNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    },
+    {
+     "name": "SAKO 2kVA 12V Solar Off-Grid Hybrid Inverter E-SUN",
+     "price": 310500,
+     "unit": 155250,
+     "url": "https://www.jumia.com.ng/generic-sako-2kva-12v-solar-off-grid-hybrid-inverter-e-sun-420257274.html",
+     "sku": "GE779GP7EANR6NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
    "key": "inverter|generic|nomodel|10kva|48v|hybrid",
    "cls": "inverter",
    "spec": {
@@ -1372,202 +1149,6 @@
      "unit": 167000,
      "url": "https://www.jumia.com.ng/generic-blue-power-10kva-48v-hybrid-inverter-with-inbuilt-100a-mppt-420232790.html",
      "sku": "GE779GP6RXSG2NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|sumecfirman|spg3000|3.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "sumec firman",
-    "model_line": "SPG3000",
-    "rating": 3.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 2,
-    "median": 372495,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 106427.14,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sumec firman"
-   ],
-   "receipts": [
-    {
-     "name": "SPG3000 Full 100% 3.5KVA Manual Start Generator",
-     "price": 349990,
-     "unit": 99997.14,
-     "url": "https://www.jumia.com.ng/sumec-firman-spg3000-full-100-3.5kva-manual-start-generator-419780216.html",
-     "sku": "BR747GP7MLAZBNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "100% Copper 3.5KVA Manual Start Generator - SPG3000",
-     "price": 395000,
-     "unit": 112857.14,
-     "url": "https://www.jumia.com.ng/sumec-firman-100-copper-3.5kva-manual-start-generator-spg3000-419780221.html",
-     "sku": "BR747GP6TF2C7NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|sumecfirman|nomodel|10kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "sumec firman",
-    "model_line": null,
-    "rating": 10,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 2,
-    "median": 910000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 91000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sumec firman"
-   ],
-   "receipts": [
-    {
-     "name": "10KVA Generator Key Starter + Oil - ECO10990ES 100% Copper",
-     "price": 900000,
-     "unit": 90000,
-     "url": "https://www.jumia.com.ng/sumec-firman-10kva-generator-key-starter-oil-eco10990es-100-copper-420257322.html",
-     "sku": "BR747GP6ZGYSINAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "10KVA ECO10990ES Generator Key Starter - 100% Copper",
-     "price": 920000,
-     "unit": 92000,
-     "url": "https://www.jumia.com.ng/sumec-firman-10kva-eco10990es-generator-key-starter-100-copper-420257335.html",
-     "sku": "BR747GP7HXEJMNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|nomodel|5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": null,
-    "rating": 5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 2,
-    "median": 434997.5,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 86999.5,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "5kva Key Starter Generator - SV7800E2",
-     "price": 431995,
-     "unit": 86399,
-     "url": "https://www.jumia.com.ng/elepaq-5kva-key-starter-generator-sv7800e2-420644576.html",
-     "sku": "EL479GP7QD3Q2NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "Strong 5kva Key Starter Generator - SV7800E2",
-     "price": 438000,
-     "unit": 87600,
-     "url": "https://www.jumia.com.ng/elepaq-strong-5kva-key-starter-generator-sv7800e2-420644588.html",
-     "sku": "EL479GP82V7FENAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|sumecfirman|nomodel|4.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "sumec firman",
-    "model_line": null,
-    "rating": 4.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 2,
-    "median": 500250,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 111166.67,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sumec firman"
-   ],
-   "receipts": [
-    {
-     "name": "100% Copper 4.5KVA Key Start Generator - FPG3800E2",
-     "price": 485500,
-     "unit": 107888.89,
-     "url": "https://www.jumia.com.ng/sumec-firman-100-copper-4.5kva-key-start-generator-fpg3800e2-419780127.html",
-     "sku": "BR747GP7T2XH3NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "4.5kva Manual Start Generator 100% Copper",
-     "price": 515000,
-     "unit": 114444.44,
-     "url": "https://www.jumia.com.ng/sumec-firman-4.5kva-manual-start-generator-100-copper-418541624.html",
-     "sku": "BR747GP7BIRLHNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -1672,26 +1253,26 @@
    ]
   },
   {
-   "key": "generator|elepaq|nomodel|12kva|nov|notopo",
+   "key": "generator|elepaq|sv6800|4.5kva|nov|notopo",
    "cls": "generator",
    "spec": {
     "brand": "elepaq",
-    "model_line": null,
-    "rating": 12,
+    "model_line": "SV6800",
+    "rating": 4.5,
     "unit": "kVA",
     "voltage": null,
     "topology": null
    },
    "price": {
     "n": 2,
-    "median": 775000,
+    "median": 372500,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 2,
-    "median": 64583.34,
+    "median": 82777.78,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -1701,95 +1282,46 @@
    ],
    "receipts": [
     {
-     "name": "12KVA SV28000E2 Key Start Generator 100% Quality",
-     "price": 750000,
-     "unit": 62500,
-     "url": "https://www.jumia.com.ng/elepaq-12kva-sv28000e2-key-start-generator-100-quality-419759618.html",
-     "sku": "EL479GP7YSEUNNAFAMZ",
+     "name": " SV6800 4.5KVA Manual Start Not Constant Generator- Strong Quality",
+     "price": 350000,
+     "unit": 77777.78,
+     "url": "https://www.jumia.com.ng/elepaq-sv6800-4.5kva-manual-start-not-constant-generator-strong-quality-418787630.html",
+     "sku": "EL479GP6OC8JHNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": " CONSTANT 12KVA Key Start Generator SV22000E2 100% Strong Quality",
-     "price": 800000,
-     "unit": 66666.67,
-     "url": "https://www.jumia.com.ng/elepaq-constant-12kva-key-start-generator-sv22000e2-100-strong-quality-418537561.html",
-     "sku": "EL479GP6W0M8DNAFAMZ",
+     "name": "4.5KVA GENERATOR (SV6800) MANUAL STARTER WITH 100%COPPER COIL",
+     "price": 395000,
+     "unit": 87777.78,
+     "url": "https://www.jumia.com.ng/elepaq-4.5kva-generator-sv6800-manual-starter-with-100copper-coil-419552082.html",
+     "sku": "EL479GP72U2NRNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
    ]
   },
   {
-   "key": "solar_panel|generic|nomodel|160w|12v|mono",
-   "cls": "solar_panel",
+   "key": "charge_ctrl|generic|nomodel|30a|12v|notopo",
+   "cls": "charge_ctrl",
    "spec": {
     "brand": "generic",
     "model_line": null,
-    "rating": 160,
-    "unit": "W",
-    "voltage": 12,
-    "topology": "mono"
-   },
-   "price": {
-    "n": 2,
-    "median": 67500,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 421.88,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "160watts Monocrystalline Solar Panel 12V",
-     "price": 50000,
-     "unit": 312.5,
-     "url": "https://www.jumia.com.ng/generic-160watts-monocrystalline-solar-panel-12v-419763340.html",
-     "sku": "GE779GP6OQC9JNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "2pcs 160watts Monocrystalline Solar Panel 12V",
-     "price": 85000,
-     "unit": 531.25,
-     "url": "https://www.jumia.com.ng/generic-2pcs-160watts-monocrystalline-solar-panel-12v-419763346.html",
-     "sku": "GE779GP7OGCK7NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "solar_panel|generic|panel12v|200w|12v|notopo",
-   "cls": "solar_panel",
-   "spec": {
-    "brand": "generic",
-    "model_line": "PANEL12V",
-    "rating": 200,
-    "unit": "W",
+    "rating": 30,
+    "unit": "A",
     "voltage": 12,
     "topology": null
    },
    "price": {
     "n": 2,
-    "median": 68950,
+    "median": 16249.5,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 2,
-    "median": 344.75,
+    "median": 541.65,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -1799,149 +1331,20 @@
    ],
    "receipts": [
     {
-     "name": "200W SOLAR PANEL 12V/24V/36V",
-     "price": 68700,
-     "unit": 343.5,
-     "url": "https://www.jumia.com.ng/generic-200w-solar-panel-12v24v36v-420414841.html",
-     "sku": "GE779GP6UZHOANAFAMZ",
+     "name": "30A 12v Solar Charge Controller",
+     "price": 13500,
+     "unit": 450,
+     "url": "https://www.jumia.com.ng/30a-12v-solar-charge-controller-generic-mpg11476339.html",
+     "sku": "GE779GP85OCEWNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     },
     {
-     "name": " 200W SOLAR PANEL 12V/24V/36V",
-     "price": 69200,
-     "unit": 346,
-     "url": "https://www.jumia.com.ng/generic-200w-solar-panel-12v24v36v-420425862.html",
-     "sku": "GE779GP724XF6NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "solar_panel|generic|nomodel|100w|12v|mono",
-   "cls": "solar_panel",
-   "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 100,
-    "unit": "W",
-    "voltage": 12,
-    "topology": "mono"
-   },
-   "price": {
-    "n": 2,
-    "median": 49450,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 2,
-    "median": 494.5,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "100W 12V Mono Crystal Solar Panel",
-     "price": 39000,
-     "unit": 390,
-     "url": "https://www.jumia.com.ng/generic-100w-12v-mono-crystal-solar-panel-380024202.html",
-     "sku": "GE779GP5ANWBCNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    },
-    {
-     "name": "100W 12V Mono Crystal Solar Panel 2 UNITS (200WATTS)",
-     "price": 59900,
-     "unit": 599,
-     "url": "https://www.jumia.com.ng/100w-12v-mono-crystal-solar-panel-sunshine-mpg10326672.html",
-     "sku": "GE779GP7GAA84NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "inverter|cworthenergy|nomodel|1.8kva|12v|hybrid",
-   "cls": "inverter",
-   "spec": {
-    "brand": "cworth energy",
-    "model_line": null,
-    "rating": 1.8,
-    "unit": "kVA",
-    "voltage": 12,
-    "topology": "hybrid"
-   },
-   "price": {
-    "n": 1,
-    "median": 251911,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 139950.56,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "cworth energy"
-   ],
-   "receipts": [
-    {
-     "name": "1.8Kva 12V ECO Hybrid Inverter",
-     "price": 251911,
-     "unit": 139950.56,
-     "url": "https://www.jumia.com.ng/cworth-energy-1.8kva-12v-eco-hybrid-inverter-420246331.html",
-     "sku": "CW780GP6U3TUYNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "inverter|ipowerplus|nomodel|5kva|48v|pure_sine",
-   "cls": "inverter",
-   "spec": {
-    "brand": "ipowerplus",
-    "model_line": null,
-    "rating": 5,
-    "unit": "kVA",
-    "voltage": 48,
-    "topology": "pure_sine"
-   },
-   "price": {
-    "n": 1,
-    "median": 655000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 131000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "ipowerplus"
-   ],
-   "receipts": [
-    {
-     "name": "5KVA/48V Pure Sine Wave Inverter",
-     "price": 655000,
-     "unit": 131000,
-     "url": "https://www.jumia.com.ng/ipowerplus-5kva48v-pure-sine-wave-inverter-47247032.html",
-     "sku": "IP449GP0DQK82NAFAMZ",
+     "name": "30A 12v Solar Charge Controller",
+     "price": 18999,
+     "unit": 633.3,
+     "url": "https://www.jumia.com.ng/generic-30a-12v-solar-charge-controller-404283645.html",
+     "sku": "GE779GP7IOH40NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -1988,6 +1391,46 @@
    ]
   },
   {
+   "key": "inverter|cworthenergy|nomodel|1.8kva|12v|hybrid",
+   "cls": "inverter",
+   "spec": {
+    "brand": "cworth energy",
+    "model_line": null,
+    "rating": 1.8,
+    "unit": "kVA",
+    "voltage": 12,
+    "topology": "hybrid"
+   },
+   "price": {
+    "n": 1,
+    "median": 265169,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 147316.11,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "cworth energy"
+   ],
+   "receipts": [
+    {
+     "name": "1.8Kva 12V ECO Hybrid Inverter",
+     "price": 265169,
+     "unit": 147316.11,
+     "url": "https://www.jumia.com.ng/cworth-energy-1.8kva-12v-eco-hybrid-inverter-420246331.html",
+     "sku": "CW780GP6U3TUYNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
    "key": "inverter|generic|nomodel|3.2kva|nov|notopo",
    "cls": "inverter",
    "spec": {
@@ -2022,6 +1465,46 @@
      "unit": 243750,
      "url": "https://www.jumia.com.ng/generic-3.2kva-all-in-one-solar-inverter-400w-solar-panel-420325152.html",
      "sku": "GE779GP714HM6NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|suoer|nomodel|3kva|nov|notopo",
+   "cls": "inverter",
+   "spec": {
+    "brand": "suoer",
+    "model_line": null,
+    "rating": 3,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 52900,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 17633.33,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "suoer"
+   ],
+   "receipts": [
+    {
+     "name": "3000W Solar Inverter With Anti Reverse Protection",
+     "price": 52900,
+     "unit": 17633.33,
+     "url": "https://www.jumia.com.ng/suoer-3000w-solar-inverter-with-anti-reverse-protection-420167304.html",
+     "sku": "SU366GP7A6SDINAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -2148,86 +1631,6 @@
    ]
   },
   {
-   "key": "battery|solarpower|nomodel|220ah|12v|notopo",
-   "cls": "battery",
-   "spec": {
-    "brand": "solar power",
-    "model_line": null,
-    "rating": 220,
-    "unit": "Ah",
-    "voltage": 12,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 255000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 96590.91,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "solar power"
-   ],
-   "receipts": [
-    {
-     "name": "SMS Battery 220Ah (12V)",
-     "price": 255000,
-     "unit": 96590.91,
-     "url": "https://www.jumia.com.ng/solar-power-sms-battery-220ah-12v-420305858.html",
-     "sku": "SO686GP819GHQNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "inverter|bluegate|bg2000|2kva|24v|pure_sine",
-   "cls": "inverter",
-   "spec": {
-    "brand": "blue gate",
-    "model_line": "BG2000",
-    "rating": 2,
-    "unit": "kVA",
-    "voltage": 24,
-    "topology": "pure_sine"
-   },
-   "price": {
-    "n": 1,
-    "median": 294999,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 147499.5,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "blue gate"
-   ],
-   "receipts": [
-    {
-     "name": "2kVA Pure Sine Wave Inverter 24V BG2000 ",
-     "price": 294999,
-     "unit": 147499.5,
-     "url": "https://www.jumia.com.ng/blue-gate-2kva-pure-sine-wave-inverter-24v-bg2000-418574499.html",
-     "sku": "BL670GP89CW7XNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
    "key": "inverter|generic|suoer3000|3000kva|nov|notopo",
    "cls": "inverter",
    "spec": {
@@ -2262,6 +1665,86 @@
      "unit": 19.33,
      "url": "https://www.jumia.com.ng/generic-suoer-3000-watts-3000w-solar-inverter-3000kva-418746383.html",
      "sku": "GE779GP78ZOFHNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|generic|nomodel|2kva|12v|pure_sine",
+   "cls": "inverter",
+   "spec": {
+    "brand": "generic",
+    "model_line": null,
+    "rating": 2,
+    "unit": "kVA",
+    "voltage": 12,
+    "topology": "pure_sine"
+   },
+   "price": {
+    "n": 1,
+    "median": 78000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 39000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "generic"
+   ],
+   "receipts": [
+    {
+     "name": "Car/Pure Sine Wave Inverter 2000w 12V",
+     "price": 78000,
+     "unit": 39000,
+     "url": "https://www.jumia.com.ng/generic-carpure-sine-wave-inverter-2000w-12v-420596496.html",
+     "sku": "GE779GP7RICZINAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "battery|solarpower|nomodel|220ah|12v|notopo",
+   "cls": "battery",
+   "spec": {
+    "brand": "solar power",
+    "model_line": null,
+    "rating": 220,
+    "unit": "Ah",
+    "voltage": 12,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 255000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 96590.91,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "solar power"
+   ],
+   "receipts": [
+    {
+     "name": "SMS Battery 220Ah (12V)",
+     "price": 255000,
+     "unit": 96590.91,
+     "url": "https://www.jumia.com.ng/solar-power-sms-battery-220ah-12v-420305858.html",
+     "sku": "SO686GP819GHQNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -2308,120 +1791,160 @@
    ]
   },
   {
-   "key": "inverter|suoer|nomodel|3kva|nov|notopo",
+   "key": "inverter|bluegate|bg2000|2kva|24v|pure_sine",
    "cls": "inverter",
    "spec": {
-    "brand": "suoer",
-    "model_line": null,
-    "rating": 3,
+    "brand": "blue gate",
+    "model_line": "BG2000",
+    "rating": 2,
     "unit": "kVA",
+    "voltage": 24,
+    "topology": "pure_sine"
+   },
+   "price": {
+    "n": 1,
+    "median": 294999,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 147499.5,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "blue gate"
+   ],
+   "receipts": [
+    {
+     "name": "2kVA Pure Sine Wave Inverter 24V BG2000 ",
+     "price": 294999,
+     "unit": 147499.5,
+     "url": "https://www.jumia.com.ng/blue-gate-2kva-pure-sine-wave-inverter-24v-bg2000-418574499.html",
+     "sku": "BL670GP89CW7XNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "solar_panel|secenergystorage|nomodel|300w|nov|notopo",
+   "cls": "solar_panel",
+   "spec": {
+    "brand": "sec energy storage",
+    "model_line": null,
+    "rating": 300,
+    "unit": "W",
     "voltage": null,
     "topology": null
    },
    "price": {
     "n": 1,
-    "median": 52900,
+    "median": 250000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 17633.33,
+    "median": 833.33,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "suoer"
+    "sec energy storage"
    ],
    "receipts": [
     {
-     "name": "3000W Solar Inverter With Anti Reverse Protection",
-     "price": 52900,
-     "unit": 17633.33,
-     "url": "https://www.jumia.com.ng/suoer-3000w-solar-inverter-with-anti-reverse-protection-420167304.html",
-     "sku": "SU366GP7A6SDINAFAMZ",
+     "name": " 300w portable power station + 60W solar panel",
+     "price": 250000,
+     "unit": 833.33,
+     "url": "https://www.jumia.com.ng/300w-portable-power-station-60w-solar-panel-sec-energy-storage-mpg12077144.html",
+     "sku": "SE730GP737GOUNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
    ]
   },
   {
-   "key": "inverter|sako|nomodel|4.2kva|24v|hybrid",
+   "key": "inverter|ipowerplus|nomodel|5kva|48v|pure_sine",
    "cls": "inverter",
    "spec": {
-    "brand": "sako",
+    "brand": "ipowerplus",
     "model_line": null,
-    "rating": 4.2,
+    "rating": 5,
+    "unit": "kVA",
+    "voltage": 48,
+    "topology": "pure_sine"
+   },
+   "price": {
+    "n": 1,
+    "median": 655000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 131000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "ipowerplus"
+   ],
+   "receipts": [
+    {
+     "name": "5KVA/48V Pure Sine Wave Inverter",
+     "price": 655000,
+     "unit": 131000,
+     "url": "https://www.jumia.com.ng/ipowerplus-5kva48v-pure-sine-wave-inverter-47247032.html",
+     "sku": "IP449GP0DQK82NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|mopower|nomodel|3.5kva|24v|pure_sine",
+   "cls": "inverter",
+   "spec": {
+    "brand": "mopower",
+    "model_line": null,
+    "rating": 3.5,
     "unit": "kVA",
     "voltage": 24,
-    "topology": "hybrid"
+    "topology": "pure_sine"
    },
    "price": {
     "n": 1,
-    "median": 580000,
+    "median": 500000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 138095.24,
+    "median": 142857.14,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "sako"
+    "mopower"
    ],
    "receipts": [
     {
-     "name": "4.2kva hybrid inverter 24v",
-     "price": 580000,
-     "unit": 138095.24,
-     "url": "https://www.jumia.com.ng/sako-4.2kva-hybrid-inverter-24v-420305626.html",
-     "sku": "SA442GP7NG79ANAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "inverter|felicitysolar|nomodel|12kva|nov|hybrid",
-   "cls": "inverter",
-   "spec": {
-    "brand": "felicity solar",
-    "model_line": null,
-    "rating": 12,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": "hybrid"
-   },
-   "price": {
-    "n": 1,
-    "median": 1250000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 104166.67,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "felicity solar"
-   ],
-   "receipts": [
-    {
-     "name": "12kVA&8VA HIGH VOLTAGE AND HYBRID INVERTER",
-     "price": 1250000,
-     "unit": 104166.67,
-     "url": "https://www.jumia.com.ng/12kva8va-high-voltage-and-hybrid-inverter-felicity-solar-mpg12080274.html",
-     "sku": "FE797GP6NSMRQNAFAMZ",
+     "name": "3.5kva 24v Pure Sine Wave Inverter",
+     "price": 500000,
+     "unit": 142857.14,
+     "url": "https://www.jumia.com.ng/mopower-3.5kva-24v-pure-sine-wave-inverter-420146377.html",
+     "sku": "MO892GP7W7KHYNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -2468,40 +1991,40 @@
    ]
   },
   {
-   "key": "battery|safepower|nomodel|200ah|12v|notopo",
-   "cls": "battery",
+   "key": "inverter|felicitysolar|nomodel|12kva|nov|hybrid",
+   "cls": "inverter",
    "spec": {
-    "brand": "safepower",
+    "brand": "felicity solar",
     "model_line": null,
-    "rating": 200,
-    "unit": "Ah",
-    "voltage": 12,
-    "topology": null
+    "rating": 12,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": "hybrid"
    },
    "price": {
     "n": 1,
-    "median": 425999,
+    "median": 1250000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 177499.58,
+    "median": 104166.67,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "safepower"
+    "felicity solar"
    ],
    "receipts": [
     {
-     "name": "12v 200Ah Inverter Batteries",
-     "price": 425999,
-     "unit": 177499.58,
-     "url": "https://www.jumia.com.ng/safepower-12v-200ah-inverter-batteries-40003359.html",
-     "sku": "SA796GR1KR93ONAFAMZ",
+     "name": "12kVA&8VA HIGH VOLTAGE AND HYBRID INVERTER",
+     "price": 1250000,
+     "unit": 104166.67,
+     "url": "https://www.jumia.com.ng/12kva8va-high-voltage-and-hybrid-inverter-felicity-solar-mpg12080274.html",
+     "sku": "FE797GP6NSMRQNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -2548,40 +2071,40 @@
    ]
   },
   {
-   "key": "inverter|afriipower|nomodel|3.5kva|48v|pure_sine",
+   "key": "inverter|sako|nomodel|4.2kva|24v|hybrid",
    "cls": "inverter",
    "spec": {
-    "brand": "afriipower",
+    "brand": "sako",
     "model_line": null,
-    "rating": 3.5,
+    "rating": 4.2,
     "unit": "kVA",
-    "voltage": 48,
-    "topology": "pure_sine"
+    "voltage": 24,
+    "topology": "hybrid"
    },
    "price": {
     "n": 1,
-    "median": 630000,
+    "median": 580000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 180000,
+    "median": 138095.24,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "afriipower"
+    "sako"
    ],
    "receipts": [
     {
-     "name": "3.5kVA 48V Pure Sine Wave Inverter",
-     "price": 630000,
-     "unit": 180000,
-     "url": "https://www.jumia.com.ng/afriipower-3.5kva-48v-pure-sine-wave-inverter-407707061.html",
-     "sku": "AF479GP6VPU9ENAFAMZ",
+     "name": "4.2kva hybrid inverter 24v",
+     "price": 580000,
+     "unit": 138095.24,
+     "url": "https://www.jumia.com.ng/sako-4.2kva-hybrid-inverter-24v-420305626.html",
+     "sku": "SA442GP7NG79ANAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -2628,50 +2151,50 @@
    ]
   },
   {
-   "key": "inverter|luminous|nomodel|5kva|48v|pure_sine",
+   "key": "inverter|afriipower|nomodel|3.5kva|48v|pure_sine",
    "cls": "inverter",
    "spec": {
-    "brand": "luminous",
+    "brand": "afriipower",
     "model_line": null,
-    "rating": 5,
+    "rating": 3.5,
     "unit": "kVA",
     "voltage": 48,
     "topology": "pure_sine"
    },
    "price": {
     "n": 1,
-    "median": 1269900,
+    "median": 630000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 253980,
+    "median": 180000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "luminous"
+    "afriipower"
    ],
    "receipts": [
     {
-     "name": "5kva 48V-DC Powerful Cruze Pure Sine Wave Inverter",
-     "price": 1269900,
-     "unit": 253980,
-     "url": "https://www.jumia.com.ng/luminous-5kva-48v-dc-powerful-cruze-pure-sine-wave-inverter-98346793.html",
-     "sku": "LU374GP0NOAEDNAFAMZ",
+     "name": "3.5kVA 48V Pure Sine Wave Inverter",
+     "price": 630000,
+     "unit": 180000,
+     "url": "https://www.jumia.com.ng/afriipower-3.5kva-48v-pure-sine-wave-inverter-407707061.html",
+     "sku": "AF479GP6VPU9ENAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
    ]
   },
   {
-   "key": "battery|genus|nomodel|200ah|12v|notopo",
+   "key": "battery|safepower|nomodel|200ah|12v|notopo",
    "cls": "battery",
    "spec": {
-    "brand": "genus",
+    "brand": "safepower",
     "model_line": null,
     "rating": 200,
     "unit": "Ah",
@@ -2693,55 +2216,55 @@
     "confidence": "listings"
    },
    "brands": [
-    "genus"
+    "safepower"
    ],
    "receipts": [
     {
-     "name": "200AH 12V Battery",
+     "name": "12v 200Ah Inverter Batteries",
      "price": 425999,
      "unit": 177499.58,
-     "url": "https://www.jumia.com.ng/200ah-12v-battery-genus-mpg1180521.html",
-     "sku": "GE027EL0R36TXNAFAMZ",
+     "url": "https://www.jumia.com.ng/safepower-12v-200ah-inverter-batteries-40003359.html",
+     "sku": "SA796GR1KR93ONAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
    ]
   },
   {
-   "key": "battery|luxsun|nomodel|208.33333333333334ah|24v|lithium",
-   "cls": "battery",
+   "key": "inverter|generic|nomodel|3.6kva|24v|hybrid",
+   "cls": "inverter",
    "spec": {
-    "brand": "luxsun",
+    "brand": "generic",
     "model_line": null,
-    "rating": 208.33333333333334,
-    "unit": "Ah",
+    "rating": 3.6,
+    "unit": "kVA",
     "voltage": 24,
-    "topology": "lithium"
+    "topology": "hybrid"
    },
    "price": {
     "n": 1,
-    "median": 1250000,
+    "median": 378000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 250000,
+    "median": 105000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "luxsun"
+    "generic"
    ],
    "receipts": [
     {
-     "name": " 5kWh 24V Lithium Battery",
-     "price": 1250000,
-     "unit": 250000,
-     "url": "https://www.jumia.com.ng/luxsun-5kwh-24v-lithium-battery-420310151.html",
-     "sku": "LU377GP6V527QNAFAMZ",
+     "name": "Grovolt Solar 3.6kva/24v Hybrid Inverter",
+     "price": 378000,
+     "unit": 105000,
+     "url": "https://www.jumia.com.ng/generic-grovolt-solar-3.6kva24v-hybrid-inverter-420257285.html",
+     "sku": "GE779GP7KUFEQNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -2788,26 +2311,106 @@
    ]
   },
   {
-   "key": "inverter|mopower|nomodel|3.5kva|24v|pure_sine",
-   "cls": "inverter",
+   "key": "battery|luxsun|nomodel|208.33333333333334ah|24v|lithium",
+   "cls": "battery",
    "spec": {
-    "brand": "mopower",
+    "brand": "luxsun",
     "model_line": null,
-    "rating": 3.5,
-    "unit": "kVA",
+    "rating": 208.33333333333334,
+    "unit": "Ah",
     "voltage": 24,
-    "topology": "pure_sine"
+    "topology": "lithium"
    },
    "price": {
     "n": 1,
-    "median": 500000,
+    "median": 1250000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 142857.14,
+    "median": 250000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "luxsun"
+   ],
+   "receipts": [
+    {
+     "name": " 5kWh 24V Lithium Battery",
+     "price": 1250000,
+     "unit": 250000,
+     "url": "https://www.jumia.com.ng/luxsun-5kwh-24v-lithium-battery-420310151.html",
+     "sku": "LU377GP6V527QNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|generic|mppt6400w|6.3kva|48v|mppt",
+   "cls": "inverter",
+   "spec": {
+    "brand": "generic",
+    "model_line": "MPPT6400W",
+    "rating": 6.3,
+    "unit": "kVA",
+    "voltage": 48,
+    "topology": "mppt"
+   },
+   "price": {
+    "n": 1,
+    "median": 790000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 125396.83,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "generic"
+   ],
+   "receipts": [
+    {
+     "name": "PRAG PRAG_ 6.3KVA/48V Heavy Duty Inverter 120A MPPT 6400W",
+     "price": 790000,
+     "unit": 125396.83,
+     "url": "https://www.jumia.com.ng/generic-prag-prag-6.3kva48v-heavy-duty-inverter-120a-mppt-6400w-420232414.html",
+     "sku": "GE779GP7AT8BMNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|mopower|nomodel|3.5kva|48v|pure_sine",
+   "cls": "inverter",
+   "spec": {
+    "brand": "mopower",
+    "model_line": null,
+    "rating": 3.5,
+    "unit": "kVA",
+    "voltage": 48,
+    "topology": "pure_sine"
+   },
+   "price": {
+    "n": 1,
+    "median": 520000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 148571.43,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -2817,11 +2420,11 @@
    ],
    "receipts": [
     {
-     "name": "3.5kva 24v Pure Sine Wave Inverter",
-     "price": 500000,
-     "unit": 142857.14,
-     "url": "https://www.jumia.com.ng/mopower-3.5kva-24v-pure-sine-wave-inverter-420146377.html",
-     "sku": "MO892GP7W7KHYNAFAMZ",
+     "name": "3.5kVA / 48V Pure Sine Wave Inverter (LCD)",
+     "price": 520000,
+     "unit": 148571.43,
+     "url": "https://www.jumia.com.ng/mopower-3.5kva-48v-pure-sine-wave-inverter-lcd-420305558.html",
+     "sku": "MO892GP81310ENAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -2908,46 +2511,6 @@
    ]
   },
   {
-   "key": "inverter|generic|nomodel|3.2kva|nov|pure_sine",
-   "cls": "inverter",
-   "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 3.2,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": "pure_sine"
-   },
-   "price": {
-    "n": 1,
-    "median": 585000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 182812.5,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "CENTURY 3.2KVA Pure Sine Wave Solar Inverter",
-     "price": 585000,
-     "unit": 182812.5,
-     "url": "https://www.jumia.com.ng/generic-century-3.2kva-pure-sine-wave-solar-inverter-420325131.html",
-     "sku": "GE779GP6TZACUNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
    "key": "inverter|generic|nomodel|1.5kva|nov|notopo",
    "cls": "inverter",
    "spec": {
@@ -2988,40 +2551,120 @@
    ]
   },
   {
-   "key": "inverter|mopower|nomodel|3.5kva|48v|pure_sine",
+   "key": "inverter|generic|nomodel|3.2kva|nov|pure_sine",
    "cls": "inverter",
    "spec": {
-    "brand": "mopower",
+    "brand": "generic",
     "model_line": null,
-    "rating": 3.5,
+    "rating": 3.2,
     "unit": "kVA",
-    "voltage": 48,
+    "voltage": null,
     "topology": "pure_sine"
    },
    "price": {
     "n": 1,
-    "median": 520000,
+    "median": 585000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 148571.43,
+    "median": 182812.5,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "mopower"
+    "generic"
    ],
    "receipts": [
     {
-     "name": "3.5kVA / 48V Pure Sine Wave Inverter (LCD)",
-     "price": 520000,
-     "unit": 148571.43,
-     "url": "https://www.jumia.com.ng/mopower-3.5kva-48v-pure-sine-wave-inverter-lcd-420305558.html",
-     "sku": "MO892GP81310ENAFAMZ",
+     "name": "CENTURY 3.2KVA Pure Sine Wave Solar Inverter",
+     "price": 585000,
+     "unit": 182812.5,
+     "url": "https://www.jumia.com.ng/generic-century-3.2kva-pure-sine-wave-solar-inverter-420325131.html",
+     "sku": "GE779GP6TZACUNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|solarpower|nomodel|1kva|nov|notopo",
+   "cls": "inverter",
+   "spec": {
+    "brand": "solar power",
+    "model_line": null,
+    "rating": 1,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 65000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 65000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "solar power"
+   ],
+   "receipts": [
+    {
+     "name": "1000W Inverter With Inbuilt 10A Battery Charger",
+     "price": 65000,
+     "unit": 65000,
+     "url": "https://www.jumia.com.ng/solar-power-1000w-inverter-with-inbuilt-10a-battery-charger-420146633.html",
+     "sku": "SO686GP766XD2NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "battery|genus|nomodel|200ah|12v|notopo",
+   "cls": "battery",
+   "spec": {
+    "brand": "genus",
+    "model_line": null,
+    "rating": 200,
+    "unit": "Ah",
+    "voltage": 12,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 425999,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 177499.58,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "genus"
+   ],
+   "receipts": [
+    {
+     "name": "200AH 12V Battery",
+     "price": 425999,
+     "unit": 177499.58,
+     "url": "https://www.jumia.com.ng/200ah-12v-battery-genus-mpg1180521.html",
+     "sku": "GE027EL0R36TXNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -3068,80 +2711,120 @@
    ]
   },
   {
-   "key": "inverter|generic|nomodel|3.6kva|24v|hybrid",
+   "key": "inverter|sun|mppt500v|4.2kva|24v|hybrid",
    "cls": "inverter",
    "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 3.6,
+    "brand": "sun",
+    "model_line": "MPPT500V",
+    "rating": 4.2,
     "unit": "kVA",
     "voltage": 24,
     "topology": "hybrid"
    },
    "price": {
     "n": 1,
-    "median": 378000,
+    "median": 45000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 105000,
+    "median": 10714.29,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "generic"
+    "sun"
    ],
    "receipts": [
     {
-     "name": "Grovolt Solar 3.6kva/24v Hybrid Inverter",
-     "price": 378000,
-     "unit": 105000,
-     "url": "https://www.jumia.com.ng/generic-grovolt-solar-3.6kva24v-hybrid-inverter-420257285.html",
-     "sku": "GE779GP7KUFEQNAFAMZ",
+     "name": " 4.2KVA 24V Hybrid Solar Inverter with Built-in MPPT 500V, Pure Sine Wave",
+     "price": 45000,
+     "unit": 10714.29,
+     "url": "https://www.jumia.com.ng/sun-4.2kva-24v-hybrid-solar-inverter-with-built-in-mppt-500v-pure-sine-wave-420146355.html",
+     "sku": "SU633GP7J416UNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
    ]
   },
   {
-   "key": "solar_panel|secenergystorage|nomodel|300w|nov|notopo",
-   "cls": "solar_panel",
+   "key": "inverter|bluepower|nomodel|10kva|48v|hybrid",
+   "cls": "inverter",
    "spec": {
-    "brand": "sec energy storage",
+    "brand": "blue power",
     "model_line": null,
-    "rating": 300,
-    "unit": "W",
-    "voltage": null,
-    "topology": null
+    "rating": 10,
+    "unit": "kVA",
+    "voltage": 48,
+    "topology": "hybrid"
    },
    "price": {
     "n": 1,
-    "median": 250000,
+    "median": 1055000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 833.33,
+    "median": 105500,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "sec energy storage"
+    "blue power"
    ],
    "receipts": [
     {
-     "name": " 300w portable power station + 60W solar panel",
-     "price": 250000,
-     "unit": 833.33,
-     "url": "https://www.jumia.com.ng/300w-portable-power-station-60w-solar-panel-sec-energy-storage-mpg12077144.html",
-     "sku": "SE730GP737GOUNAFAMZ",
+     "name": "BLUE POWER_ 10KVA 48V Hybrid Inverter With Inbuilt 100A Mppt",
+     "price": 1055000,
+     "unit": 105500,
+     "url": "https://www.jumia.com.ng/blue-power-blue-power-10kva-48v-hybrid-inverter-with-inbuilt-100a-mppt-420221043.html",
+     "sku": "BL706GP76EDYINAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "inverter|luxsun|nomodel|4.2kva|24v|hybrid",
+   "cls": "inverter",
+   "spec": {
+    "brand": "luxsun",
+    "model_line": null,
+    "rating": 4.2,
+    "unit": "kVA",
+    "voltage": 24,
+    "topology": "hybrid"
+   },
+   "price": {
+    "n": 1,
+    "median": 480000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 114285.71,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "luxsun"
+   ],
+   "receipts": [
+    {
+     "name": " 4.2kva Solar Hybrid Inverter 24v",
+     "price": 480000,
+     "unit": 114285.71,
+     "url": "https://www.jumia.com.ng/luxsun-4.2kva-solar-hybrid-inverter-24v-420313972.html",
+     "sku": "LU377GP72S1WMNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -3228,10 +2911,50 @@
    ]
   },
   {
-   "key": "generator|senwei|nomodel|3.5kva|nov|notopo",
+   "key": "generator|elepaq|sv6800|4kva|nov|notopo",
    "cls": "generator",
    "spec": {
-    "brand": "senwei",
+    "brand": "elepaq",
+    "model_line": "SV6800",
+    "rating": 4,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 303235,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 75808.75,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "elepaq"
+   ],
+   "receipts": [
+    {
+     "name": "Elepaq 4.0kva Generator - SV6800",
+     "price": 303235,
+     "unit": 75808.75,
+     "url": "https://www.jumia.com.ng/elepaq-elepaq-4.0kva-generator-sv6800-420148618.html",
+     "sku": "EL479GP7YS5TYNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|elepaq|nomodel|3.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "elepaq",
     "model_line": null,
     "rating": 3.5,
     "unit": "kVA",
@@ -3240,28 +2963,28 @@
    },
    "price": {
     "n": 1,
-    "median": 208499,
+    "median": 471471,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 59571.14,
+    "median": 134706,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "senwei"
+    "elepaq"
    ],
    "receipts": [
     {
-     "name": "3.5KVA Manual Start Generator",
-     "price": 208499,
-     "unit": 59571.14,
-     "url": "https://www.jumia.com.ng/senwei-3.5kva-manual-start-generator-45121358.html",
-     "sku": "SE859EL1ESJA2NAFAMZ",
+     "name": " Elepaq 3.5kva Key Start Generator - AC8000E2",
+     "price": 471471,
+     "unit": 134706,
+     "url": "https://www.jumia.com.ng/elepaq-elepaq-3.5kva-key-start-generator-ac8000e2-420142616.html",
+     "sku": "EL479GP7MU7FQNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -3308,40 +3031,80 @@
    ]
   },
   {
-   "key": "generator|lutian|lt12990e|15kva|nov|notopo",
+   "key": "generator|elepaq|generator100|4.5kva|nov|notopo",
    "cls": "generator",
    "spec": {
-    "brand": "lutian",
-    "model_line": "LT12990E",
-    "rating": 15,
+    "brand": "elepaq",
+    "model_line": "GENERATOR100",
+    "rating": 4.5,
     "unit": "kVA",
     "voltage": null,
     "topology": null
    },
    "price": {
     "n": 1,
-    "median": 795000,
+    "median": 265000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 53000,
+    "median": 58888.89,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "lutian"
+    "elepaq"
    ],
    "receipts": [
     {
-     "name": "15KVA Professional Remote and Key Starter Generator- LT12990E",
-     "price": 795000,
-     "unit": 53000,
-     "url": "https://www.jumia.com.ng/lutian-15kva-professional-remote-and-key-starter-generator-lt12990e-419790102.html",
-     "sku": "LU734GP6Y4ESFNAFAMZ",
+     "name": "Elepaq, 4.5KVA MANUAL STARTER GENERATOR 100% COPPER ",
+     "price": 265000,
+     "unit": 58888.89,
+     "url": "https://www.jumia.com.ng/elepaq-4.5kva-manual-starter-generator-100-copper-elepaq-mpg12098766.html",
+     "sku": "EL479GP7233U2NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|senwei|ec52|4.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "senwei",
+    "model_line": "EC52",
+    "rating": 4.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 237599,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 52799.78,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "senwei"
+   ],
+   "receipts": [
+    {
+     "name": "4.5KVA   Manul Start Generator  - Lower Noise Level - EC52",
+     "price": 237599,
+     "unit": 52799.78,
+     "url": "https://www.jumia.com.ng/senwei-4.5kva-manul-start-generator-lower-noise-level-ec52-419067102.html",
+     "sku": "SE859GP6Y5TY3NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -3388,6 +3151,46 @@
    ]
   },
   {
+   "key": "generator|lutian|lt12990e|15kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "lutian",
+    "model_line": "LT12990E",
+    "rating": 15,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 795000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 53000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "lutian"
+   ],
+   "receipts": [
+    {
+     "name": "15KVA Professional Remote and Key Starter Generator- LT12990E",
+     "price": 795000,
+     "unit": 53000,
+     "url": "https://www.jumia.com.ng/lutian-15kva-professional-remote-and-key-starter-generator-lt12990e-419790102.html",
+     "sku": "LU734GP6Y4ESFNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
    "key": "generator|sumecfirman|spg1800|1.2kva|nov|notopo",
    "cls": "generator",
    "spec": {
@@ -3400,14 +3203,14 @@
    },
    "price": {
     "n": 1,
-    "median": 230000,
+    "median": 265000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 191666.67,
+    "median": 220833.33,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -3418,50 +3221,10 @@
    "receipts": [
     {
      "name": "1.2KVA MANUAL STARTER GENERATOR (SPG1800)",
-     "price": 230000,
-     "unit": 191666.67,
+     "price": 265000,
+     "unit": 220833.33,
      "url": "https://www.jumia.com.ng/sumec-firman-1.2kva-manual-starter-generator-spg1800-419537258.html",
      "sku": "BR747GP80X3HZNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|sumecfirman|nomodel|6.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "sumec firman",
-    "model_line": null,
-    "rating": 6.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 530000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 81538.46,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sumec firman"
-   ],
-   "receipts": [
-    {
-     "name": "6.5kva Key Start Copper Generator - ECO4990ES",
-     "price": 530000,
-     "unit": 81538.46,
-     "url": "https://www.jumia.com.ng/sumec-firman-6.5kva-key-start-copper-generator-eco4990es-420029084.html",
-     "sku": "BR747GP7ES602NAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -3508,26 +3271,66 @@
    ]
   },
   {
-   "key": "generator|kemage|km3800|4.5kva|nov|notopo",
+   "key": "generator|sumecfirman|nomodel|12kva|nov|notopo",
    "cls": "generator",
    "spec": {
-    "brand": "kemage",
-    "model_line": "KM3800",
-    "rating": 4.5,
+    "brand": "sumec firman",
+    "model_line": null,
+    "rating": 12,
     "unit": "kVA",
     "voltage": null,
     "topology": null
    },
    "price": {
     "n": 1,
-    "median": 299800,
+    "median": 1350000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 66622.22,
+    "median": 112500,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec firman"
+   ],
+   "receipts": [
+    {
+     "name": "SUMECFIRMAN 12KVA SUMEC ECO12990ES Key Starter Copper Generator",
+     "price": 1350000,
+     "unit": 112500,
+     "url": "https://www.jumia.com.ng/sumec-firman-sumecfirman-12kva-sumec-eco12990es-key-starter-copper-generator-419945570.html",
+     "sku": "BR747GP6QNBFZNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|kemage|nomodel|3.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "kemage",
+    "model_line": null,
+    "rating": 3.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 424999,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 121428.29,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -3537,51 +3340,131 @@
    ],
    "receipts": [
     {
-     "name": "Powerful 4.5KVA Manual Start Generator - KM3800",
-     "price": 299800,
-     "unit": 66622.22,
-     "url": "https://www.jumia.com.ng/powerful-4.5kva-manual-start-generator-km3800-kemage-mpg12017501.html",
-     "sku": "KE229GP782ZQNNAFAMZ",
+     "name": "KM5800E2R 3.5kva Generator with Remote Control 100% Copper",
+     "price": 424999,
+     "unit": 121428.29,
+     "url": "https://www.jumia.com.ng/kemage-km5800e2r-3.5kva-generator-with-remote-control-100-copper-420563147.html",
+     "sku": "KE229GP7UAE2ENAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
    ]
   },
   {
-   "key": "generator|sumec|nomodel|1.8kva|nov|notopo",
+   "key": "generator|sumecfirman|nomodel|6.8kva|nov|notopo",
    "cls": "generator",
    "spec": {
-    "brand": "sumec",
+    "brand": "sumec firman",
     "model_line": null,
-    "rating": 1.8,
+    "rating": 6.8,
     "unit": "kVA",
     "voltage": null,
     "topology": null
    },
    "price": {
     "n": 1,
-    "median": 219997,
+    "median": 880000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 122220.56,
+    "median": 129411.76,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "sumec"
+    "sumec firman"
    ],
    "receipts": [
     {
-     "name": "FIRMAN 1.8KVA COPPER STANDARD GENERATOR",
-     "price": 219997,
-     "unit": 122220.56,
-     "url": "https://www.jumia.com.ng/firman-1.8kva-copper-standard-generator-sumec-mpg11505830.html",
-     "sku": "SU477GP7WITF5NAFAMZ",
+     "name": "FIRMAN 6.8KVA FIRMAN GENERATOR KEY STARTER - FPG-8800E2",
+     "price": 880000,
+     "unit": 129411.76,
+     "url": "https://www.jumia.com.ng/sumec-firman-firman-6.8kva-firman-generator-key-starter-fpg-8800e2-420414820.html",
+     "sku": "BR747GP6NUAEYNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|sumecfirman|nomodel|6.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec firman",
+    "model_line": null,
+    "rating": 6.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 530000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 81538.46,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec firman"
+   ],
+   "receipts": [
+    {
+     "name": "6.5kva Key Start Copper Generator - ECO4990ES",
+     "price": 530000,
+     "unit": 81538.46,
+     "url": "https://www.jumia.com.ng/sumec-firman-6.5kva-key-start-copper-generator-eco4990es-420029084.html",
+     "sku": "BR747GP7ES602NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|sumecfirman|nomodel|4.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec firman",
+    "model_line": null,
+    "rating": 4.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 515000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 114444.44,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec firman"
+   ],
+   "receipts": [
+    {
+     "name": "4.5kva Manual Start Generator 100% Copper",
+     "price": 515000,
+     "unit": 114444.44,
+     "url": "https://www.jumia.com.ng/sumec-firman-4.5kva-manual-start-generator-100-copper-418541624.html",
+     "sku": "BR747GP7BIRLHNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -3708,126 +3591,6 @@
    ]
   },
   {
-   "key": "generator|lutian|nomodel|12kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "lutian",
-    "model_line": null,
-    "rating": 12,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 800000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 66666.67,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "lutian"
-   ],
-   "receipts": [
-    {
-     "name": "12KVA Professional Remote and Key Starter Generator",
-     "price": 800000,
-     "unit": 66666.67,
-     "url": "https://www.jumia.com.ng/lutian-12kva-professional-remote-and-key-starter-generator-418520281.html",
-     "sku": "LU734GP6WZJ6DNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|generator100|4.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": "GENERATOR100",
-    "rating": 4.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 265000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 58888.89,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "Elepaq, 4.5KVA MANUAL STARTER GENERATOR 100% COPPER ",
-     "price": 265000,
-     "unit": 58888.89,
-     "url": "https://www.jumia.com.ng/elepaq-4.5kva-manual-starter-generator-100-copper-elepaq-mpg12098766.html",
-     "sku": "EL479GP7233U2NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|sumecfirman|nomodel|12kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "sumec firman",
-    "model_line": null,
-    "rating": 12,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 1350000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 112500,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sumec firman"
-   ],
-   "receipts": [
-    {
-     "name": "SUMECFIRMAN 12KVA SUMEC ECO12990ES Key Starter Copper Generator",
-     "price": 1350000,
-     "unit": 112500,
-     "url": "https://www.jumia.com.ng/sumec-firman-sumecfirman-12kva-sumec-eco12990es-key-starter-copper-generator-419945570.html",
-     "sku": "BR747GP6QNBFZNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
    "key": "generator|kemage|km15000|15.5kva|nov|petrol",
    "cls": "generator",
    "spec": {
@@ -3862,126 +3625,6 @@
      "unit": 54838.71,
      "url": "https://www.jumia.com.ng/kemage-remote-control-generator-15.5kva-petrol-engine-km15000.-420444138.html",
      "sku": "KE229GP7ZNGLUNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|parsun|nomodel|4.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "parsun",
-    "model_line": null,
-    "rating": 4.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 498000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 110666.67,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "parsun"
-   ],
-   "receipts": [
-    {
-     "name": "Full Delivery 4.5KVA Key Start Generator - PS4000DXE2",
-     "price": 498000,
-     "unit": 110666.67,
-     "url": "https://www.jumia.com.ng/parsun-full-delivery-4.5kva-key-start-generator-ps4000dxe2-419780202.html",
-     "sku": "PA531GP6Y6J6FNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|senwei|ec52|4.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "senwei",
-    "model_line": "EC52",
-    "rating": 4.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 197599,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 43910.89,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "senwei"
-   ],
-   "receipts": [
-    {
-     "name": "4.5KVA   Manul Start Generator  - Lower Noise Level - EC52",
-     "price": 197599,
-     "unit": 43910.89,
-     "url": "https://www.jumia.com.ng/senwei-4.5kva-manul-start-generator-lower-noise-level-ec52-419067102.html",
-     "sku": "SE859GP6Y5TY3NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|sumecfirman|nomodel|6.8kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "sumec firman",
-    "model_line": null,
-    "rating": 6.8,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 880000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 129411.76,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sumec firman"
-   ],
-   "receipts": [
-    {
-     "name": "FIRMAN 6.8KVA FIRMAN GENERATOR KEY STARTER - FPG-8800E2",
-     "price": 880000,
-     "unit": 129411.76,
-     "url": "https://www.jumia.com.ng/sumec-firman-firman-6.8kva-firman-generator-key-starter-fpg-8800e2-420414820.html",
-     "sku": "BR747GP6NUAEYNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -4028,40 +3671,40 @@
    ]
   },
   {
-   "key": "generator|firman|eco8990|6.7kva|nov|notopo",
+   "key": "generator|elepaq|with100|13kva|nov|petrol",
    "cls": "generator",
    "spec": {
-    "brand": "firman",
-    "model_line": "ECO8990",
-    "rating": 6.7,
+    "brand": "elepaq",
+    "model_line": "WITH100",
+    "rating": 13,
     "unit": "kVA",
     "voltage": null,
-    "topology": null
+    "topology": "petrol"
    },
    "price": {
     "n": 1,
-    "median": 1288499,
+    "median": 1100000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 192313.28,
+    "median": 84615.38,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "firman"
+    "elepaq"
    ],
    "receipts": [
     {
-     "name": "6.7KVA - ECO 8990 ES Generator(super Engine)",
-     "price": 1288499,
-     "unit": 192313.28,
-     "url": "https://www.jumia.com.ng/firman-6.7kva-eco-8990-es-generatorsuper-engine-59423213.html",
-     "sku": "FI183GP0ILF5BNAFAMZ",
+     "name": "13KVA PETROL GENERATOR KEY STARTER WITH 100%COPPER-SV28000E2",
+     "price": 1100000,
+     "unit": 84615.38,
+     "url": "https://www.jumia.com.ng/elepaq-13kva-petrol-generator-key-starter-with-100copper-sv28000e2-419657645.html",
+     "sku": "EL479GP7IPA0BNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -4108,6 +3751,46 @@
    ]
   },
   {
+   "key": "generator|sumecfirman|with100|3.3kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec firman",
+    "model_line": "WITH100",
+    "rating": 3.3,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 590000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 178787.88,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec firman"
+   ],
+   "receipts": [
+    {
+     "name": "3.3KVA GENERATOR (FPG4800E2)WITH 100% COPPER COIL",
+     "price": 590000,
+     "unit": 178787.88,
+     "url": "https://www.jumia.com.ng/sumec-firman-3.3kva-generator-fpg4800e2with-100-copper-coil-419542952.html",
+     "sku": "BR747GP71L1INNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
    "key": "generator|maxmech|nomodel|5.5kva|nov|notopo",
    "cls": "generator",
    "spec": {
@@ -4142,246 +3825,6 @@
      "unit": 163618.18,
      "url": "https://www.jumia.com.ng/maxmech-generator-5.5kva-key-starter-with-tyre.-420393678.html",
      "sku": "MA535GP82BSW6NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|ipower|in4000c|5.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "ipower",
-    "model_line": "IN4000C",
-    "rating": 5.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 499500,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 90818.18,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "ipower"
-   ],
-   "receipts": [
-    {
-     "name": "Dependable 5.5KVA Manual Generator - IN4000C",
-     "price": 499500,
-     "unit": 90818.18,
-     "url": "https://www.jumia.com.ng/ipower-dependable-5.5kva-manual-generator-in4000c-419818382.html",
-     "sku": "IP147GP731PKZNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|nomodel|10kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": null,
-    "rating": 10,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 672499,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 67249.9,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "Powerful 10kva Key Starter Generator - SV22000E2",
-     "price": 672499,
-     "unit": 67249.9,
-     "url": "https://www.jumia.com.ng/elepaq-powerful-10kva-key-starter-generator-sv22000e2-420644581.html",
-     "sku": "EL479GP6X6V2YNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|senwei|sv2200|1.8kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "senwei",
-    "model_line": "SV2200",
-    "rating": 1.8,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 180000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 100000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "senwei"
-   ],
-   "receipts": [
-    {
-     "name": " 1.8KVA - SV2200 - Manual Generator",
-     "price": 180000,
-     "unit": 100000,
-     "url": "https://www.jumia.com.ng/senwei-1.8kva-sv2200-manual-generator-419040614.html",
-     "sku": "SE859GP7AX3WBNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|with100|13kva|nov|petrol",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": "WITH100",
-    "rating": 13,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": "petrol"
-   },
-   "price": {
-    "n": 1,
-    "median": 1100000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 84615.38,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "13KVA PETROL GENERATOR KEY STARTER WITH 100%COPPER-SV28000E2",
-     "price": 1100000,
-     "unit": 84615.38,
-     "url": "https://www.jumia.com.ng/elepaq-13kva-petrol-generator-key-starter-with-100copper-sv28000e2-419657645.html",
-     "sku": "EL479GP7IPA0BNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|senwei|nomodel|5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "senwei",
-    "model_line": null,
-    "rating": 5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 284500,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 56900,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "senwei"
-   ],
-   "receipts": [
-    {
-     "name": "Powerful 5KVA Key Starter Low Noise Generator - SV6200E2",
-     "price": 284500,
-     "unit": 56900,
-     "url": "https://www.jumia.com.ng/senwei-powerful-5kva-key-starter-low-noise-generator-sv6200e2-419776699.html",
-     "sku": "SE859GP89HM4VNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|kemage|nomodel|3.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "kemage",
-    "model_line": null,
-    "rating": 3.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 424999,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 121428.29,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "kemage"
-   ],
-   "receipts": [
-    {
-     "name": "KM5800E2R 3.5kva Generator with Remote Control 100% Copper",
-     "price": 424999,
-     "unit": 121428.29,
-     "url": "https://www.jumia.com.ng/kemage-km5800e2r-3.5kva-generator-with-remote-control-100-copper-420563147.html",
-     "sku": "KE229GP7UAE2ENAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -4428,66 +3871,26 @@
    ]
   },
   {
-   "key": "generator|sumecfirman|with100|3.3kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "sumec firman",
-    "model_line": "WITH100",
-    "rating": 3.3,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 520000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 157575.76,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sumec firman"
-   ],
-   "receipts": [
-    {
-     "name": "3.3KVA GENERATOR (FPG4800E2)WITH 100% COPPER COIL",
-     "price": 520000,
-     "unit": 157575.76,
-     "url": "https://www.jumia.com.ng/sumec-firman-3.3kva-generator-fpg4800e2with-100-copper-coil-419542952.html",
-     "sku": "BR747GP71L1INNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|constant100|3.5kva|nov|notopo",
+   "key": "generator|elepaq|nomodel|12kva|nov|notopo",
    "cls": "generator",
    "spec": {
     "brand": "elepaq",
-    "model_line": "CONSTANT100",
-    "rating": 3.5,
+    "model_line": null,
+    "rating": 12,
     "unit": "kVA",
     "voltage": null,
     "topology": null
    },
    "price": {
     "n": 1,
-    "median": 360000,
+    "median": 800000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 102857.14,
+    "median": 66666.67,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -4497,51 +3900,11 @@
    ],
    "receipts": [
     {
-     "name": "3.5KVA MANUAL STARTER GENERATOR CONSTANT 100% COPPER",
-     "price": 360000,
-     "unit": 102857.14,
-     "url": "https://www.jumia.com.ng/elepaq-3.5kva-manual-starter-generator-constant-100-copper-418856717.html",
-     "sku": "EL479GP7SVKVTNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|peakpower|nomodel|5.5kva|nov|petrol",
-   "cls": "generator",
-   "spec": {
-    "brand": "peak power",
-    "model_line": null,
-    "rating": 5.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": "petrol"
-   },
-   "price": {
-    "n": 1,
-    "median": 364450,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 66263.64,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "peak power"
-   ],
-   "receipts": [
-    {
-     "name": "Full Copper Powerful 5.5kva Portable Petrol Generator ",
-     "price": 364450,
-     "unit": 66263.64,
-     "url": "https://www.jumia.com.ng/peak-power-full-copper-powerful-5.5kva-portable-petrol-generator-420147053.html",
-     "sku": "PE565GP7715BQNAFAMZ",
+     "name": " CONSTANT 12KVA Key Start Generator SV22000E2 100% Strong Quality",
+     "price": 800000,
+     "unit": 66666.67,
+     "url": "https://www.jumia.com.ng/elepaq-constant-12kva-key-start-generator-sv22000e2-100-strong-quality-418537561.html",
+     "sku": "EL479GP6W0M8DNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -4588,120 +3951,40 @@
    ]
   },
   {
-   "key": "generator|kemage|nomodel|7kva|nov|notopo",
+   "key": "generator|firman|nomodel|6.8kva|nov|petrol",
    "cls": "generator",
    "spec": {
-    "brand": "kemage",
+    "brand": "firman",
     "model_line": null,
-    "rating": 7,
+    "rating": 6.8,
     "unit": "kVA",
     "voltage": null,
-    "topology": null
+    "topology": "petrol"
    },
    "price": {
     "n": 1,
-    "median": 1468499,
+    "median": 915000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 209785.57,
+    "median": 134558.82,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "brands": [
-    "kemage"
+    "firman"
    ],
    "receipts": [
     {
-     "name": "7.0kva Key Start Generator",
-     "price": 1468499,
-     "unit": 209785.57,
-     "url": "https://www.jumia.com.ng/kemage-7.0kva-key-start-generator-231329212.html",
-     "sku": "KE229GP3NR28PNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|nomodel|15kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": null,
-    "rating": 15,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 850000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 56666.67,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "15KVA CONSTANT SV28000E2 Key Start Generator Copper Coil",
-     "price": 850000,
-     "unit": 56666.67,
-     "url": "https://www.jumia.com.ng/elepaq-15kva-constant-sv28000e2-key-start-generator-copper-coil-419494629.html",
-     "sku": "EL479GP85B6S3NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "generator|elepaq|nomodel|2.5kva|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "brand": "elepaq",
-    "model_line": null,
-    "rating": 2.5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 360000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 144000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq"
-   ],
-   "receipts": [
-    {
-     "name": "Manual Start Strong 2.5KVA Generator",
-     "price": 360000,
-     "unit": 144000,
-     "url": "https://www.jumia.com.ng/elepaq-manual-start-strong-2.5kva-generator-418863482.html",
-     "sku": "EL479GP732W0HNAFAMZ",
+     "name": "SUMECFIRMAN ECO10990ES 6.8kvaPetrol Generator - Key Starter",
+     "price": 915000,
+     "unit": 134558.82,
+     "url": "https://www.jumia.com.ng/firman-sumecfirman-eco10990es-6.8kvapetrol-generator-key-starter-420030102.html",
+     "sku": "FI183GP6Y49JUNAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -4748,6 +4031,646 @@
    ]
   },
   {
+   "key": "generator|elepaq|sv6800|3.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "elepaq",
+    "model_line": "SV6800",
+    "rating": 3.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 350000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 100000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "elepaq"
+   ],
+   "receipts": [
+    {
+     "name": "SV6800 3.5KVA Manual Start Not Constant Generator- Strong Quality",
+     "price": 350000,
+     "unit": 100000,
+     "url": "https://www.jumia.com.ng/sv6800-3.5kva-manual-start-not-constant-generator-strong-quality-elepaq-mpg11496756.html",
+     "sku": "EL479GP70UC8TNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|parsun|nomodel|4.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "parsun",
+    "model_line": null,
+    "rating": 4.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 750000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 166666.67,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "parsun"
+   ],
+   "receipts": [
+    {
+     "name": "Parsun_ PS4000DXE2 4.5kva Generator",
+     "price": 750000,
+     "unit": 166666.67,
+     "url": "https://www.jumia.com.ng/parsun-parsun-ps4000dxe2-4.5kva-generator-420226340.html",
+     "sku": "PA531GP6OQVVENAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|peakpower|nomodel|15kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "peak power",
+    "model_line": null,
+    "rating": 15,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 910000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 60666.67,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "peak power"
+   ],
+   "receipts": [
+    {
+     "name": "15KVA Remote and Key Start PK12000E2R 100% Copper Generator",
+     "price": 910000,
+     "unit": 60666.67,
+     "url": "https://www.jumia.com.ng/peak-power-15kva-remote-and-key-start-pk12000e2r-100-copper-generator-420232385.html",
+     "sku": "PE565GP7KVGG2NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|sumec|nomodel|5.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec",
+    "model_line": null,
+    "rating": 5.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 520000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 94545.45,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec"
+   ],
+   "receipts": [
+    {
+     "name": " 5.5kva Manual Start Generator 100% Copper",
+     "price": 520000,
+     "unit": 94545.45,
+     "url": "https://www.jumia.com.ng/4.5kva-manual-start-generator-100-copper-sumec-mpg11327947.html",
+     "sku": "SU477GP72Y4HHNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|kemage|nomodel|15.5kva|nov|petrol",
+   "cls": "generator",
+   "spec": {
+    "brand": "kemage",
+    "model_line": null,
+    "rating": 15.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": "petrol"
+   },
+   "price": {
+    "n": 1,
+    "median": 900000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 58064.52,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "kemage"
+   ],
+   "receipts": [
+    {
+     "name": "Remote control power plus Generator 15.5kva Petrol Engine KM13000ER",
+     "price": 900000,
+     "unit": 58064.52,
+     "url": "https://www.jumia.com.ng/kemage-remote-control-power-plus-generator-15.5kva-petrol-engine-km13000er-420233526.html",
+     "sku": "KE229GP7NDOWINAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|sumec|nomodel|12kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec",
+    "model_line": null,
+    "rating": 12,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 1000000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 83333.33,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec"
+   ],
+   "receipts": [
+    {
+     "name": "12KVA Generator Key Starter + Oil - ECO12990ES Copper",
+     "price": 1000000,
+     "unit": 83333.33,
+     "url": "https://www.jumia.com.ng/sumec-12kva-generator-key-starter-oil-eco12990es-copper-419980417.html",
+     "sku": "SU477GP7SNXI7NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|lutian|lt10990e|12kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "lutian",
+    "model_line": "LT10990E",
+    "rating": 12,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 850000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 70833.33,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "lutian"
+   ],
+   "receipts": [
+    {
+     "name": "12KVA Generator With Remote Control - LT10990E",
+     "price": 850000,
+     "unit": 70833.33,
+     "url": "https://www.jumia.com.ng/lutian-12kva-generator-with-remote-control-lt10990e-420444111.html",
+     "sku": "LU734GP6SS91UNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|lutian|nomodel|5.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "lutian",
+    "model_line": null,
+    "rating": 5.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 599900,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 109072.73,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "lutian"
+   ],
+   "receipts": [
+    {
+     "name": " 5.5KVA GENERATOR KEY STARTER With Remote Control",
+     "price": 599900,
+     "unit": 109072.73,
+     "url": "https://www.jumia.com.ng/lutian-5.5kva-generator-key-starter-with-remote-control-420393667.html",
+     "sku": "LU734GP7VS18MNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|sumec|spg3000|2.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec",
+    "model_line": "SPG3000",
+    "rating": 2.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 520000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 208000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec"
+   ],
+   "receipts": [
+    {
+     "name": "2.5kva Manual Generator - SPG3000",
+     "price": 520000,
+     "unit": 208000,
+     "url": "https://www.jumia.com.ng/sumec-2.5kva-manual-generator-spg3000-418576413.html",
+     "sku": "SU477GP74VUILNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|kemage|km3800|4.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "kemage",
+    "model_line": "KM3800",
+    "rating": 4.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 798999,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 177555.33,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "kemage"
+   ],
+   "receipts": [
+    {
+     "name": " KEMAGEE 4.5KVA Manual Starter Power Generator- KM3800",
+     "price": 798999,
+     "unit": 177555.33,
+     "url": "https://www.jumia.com.ng/kemage-kemagee-4.5kva-manual-starter-power-generator-km3800-420448289.html",
+     "sku": "KE229GP88NYPENAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|sumec|spg3000|5.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec",
+    "model_line": "SPG3000",
+    "rating": 5.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 540000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 98181.82,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec"
+   ],
+   "receipts": [
+    {
+     "name": " 5.5kva Manual Generator - SPG3000",
+     "price": 540000,
+     "unit": 98181.82,
+     "url": "https://www.jumia.com.ng/4.5kva-manual-generator-spg3000-sumec-firman-mpg11952024.html",
+     "sku": "SU477GP78URNLNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|sumec|nomodel|4.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "sumec",
+    "model_line": null,
+    "rating": 4.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 500000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 111111.11,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "sumec"
+   ],
+   "receipts": [
+    {
+     "name": " 4.5kva Rugged Key Start Generator",
+     "price": 500000,
+     "unit": 111111.11,
+     "url": "https://www.jumia.com.ng/4.5kva-rugged-key-start-generator-sumec-mpg11396386.html",
+     "sku": "SU477GP6V7HMDNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|elepaq|nomodel|45kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "elepaq",
+    "model_line": null,
+    "rating": 45,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 400000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 8888.89,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "elepaq"
+   ],
+   "receipts": [
+    {
+     "name": " 45KVA Key Start Generator - SV8500E2 100% Copper",
+     "price": 400000,
+     "unit": 8888.89,
+     "url": "https://www.jumia.com.ng/elepaq-45kva-key-start-generator-sv8500e2-100-copper-418561719.html",
+     "sku": "EL479GP84R6XXNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "generator|elepaq|nomodel|2.5kva|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "brand": "elepaq",
+    "model_line": null,
+    "rating": 2.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 1,
+    "median": 291535,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 116614,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "elepaq"
+   ],
+   "receipts": [
+    {
+     "name": "Elepaq 2.5KVA Generator - EC5800CX",
+     "price": 291535,
+     "unit": 116614,
+     "url": "https://www.jumia.com.ng/elepaq-elepaq-2.5kva-generator-ec5800cx-420126601.html",
+     "sku": "EL479GP6SHWWMNAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "solar_panel|ecoflow|nomodel|220w|nov|lithium",
+   "cls": "solar_panel",
+   "spec": {
+    "brand": "ecoflow",
+    "model_line": null,
+    "rating": 220,
+    "unit": "W",
+    "voltage": null,
+    "topology": "lithium"
+   },
+   "price": {
+    "n": 1,
+    "median": 1025100,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 4659.55,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "ecoflow"
+   ],
+   "receipts": [
+    {
+     "name": "DELTA 3 2000 Air Portable Power Station with 220W Solar Panel, 1920Wh LiFePO4 (LFP) Battery, 1000W A",
+     "price": 1025100,
+     "unit": 4659.55,
+     "url": "https://www.jumia.com.ng/ecoflow-delta-3-2000-air-portable-power-station-with-220w-solar-panel-1920wh-lifepo4-lfp-battery-1000w-ac-output-solar-generator-for-home-backup-power-camping-rvs-free-electric-fan-420003501.html",
+     "sku": "EC981GP6SF2Z6NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
+   "key": "battery|felicitysolar|nomodel|200ah|12v|lithium",
+   "cls": "battery",
+   "spec": {
+    "brand": "felicity solar",
+    "model_line": null,
+    "rating": 200,
+    "unit": "Ah",
+    "voltage": 12,
+    "topology": "lithium"
+   },
+   "price": {
+    "n": 1,
+    "median": 560449,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 1,
+    "median": 233520.42,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "felicity solar"
+   ],
+   "receipts": [
+    {
+     "name": "2.56kWh 12V 200AH FLA Lithium Battery Storage System with Intelligent Battery Management, Deep-Cycle",
+     "price": 560449,
+     "unit": 233520.42,
+     "url": "https://www.jumia.com.ng/felicity-solar-2.56kwh-12v-200ah-fla-lithium-battery-storage-system-with-intelligent-battery-management-deep-cycle-energy-storage-and-reliable-backup-power-for-small-solar-installations-and-off-grid-applications-419964874.html",
+     "sku": "FE797GP7EMWY7NAFAMZ",
+     "channel": "online_retail",
+     "basis": "asking_price"
+    }
+   ]
+  },
+  {
    "key": "solar_panel|sunfit|nomodel|300w|12v|mono",
    "cls": "solar_panel",
    "spec": {
@@ -4788,26 +4711,26 @@
    ]
   },
   {
-   "key": "solar_panel|generic|nomodel|200w|nov|mono",
+   "key": "solar_panel|generic|panel12v|200w|12v|notopo",
    "cls": "solar_panel",
    "spec": {
     "brand": "generic",
-    "model_line": null,
+    "model_line": "PANEL12V",
     "rating": 200,
     "unit": "W",
-    "voltage": null,
-    "topology": "mono"
+    "voltage": 12,
+    "topology": null
    },
    "price": {
     "n": 1,
-    "median": 58000,
+    "median": 85000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 1,
-    "median": 290,
+    "median": 425,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -4817,11 +4740,11 @@
    ],
    "receipts": [
     {
-     "name": "Monocrystalline Solar Panels 2 UNITS (200WATTS)",
-     "price": 58000,
-     "unit": 290,
-     "url": "https://www.jumia.com.ng/generic-monocrystalline-solar-panels-2-units-200watts-400937688.html",
-     "sku": "GE779GP82XZ70NAFAMZ",
+     "name": "200W SOLAR PANEL 12V/24V/36V",
+     "price": 85000,
+     "unit": 425,
+     "url": "https://www.jumia.com.ng/generic-200w-solar-panel-12v24v36v-420414841.html",
+     "sku": "GE779GP6UZHOANAFAMZ",
      "channel": "online_retail",
      "basis": "asking_price"
     }
@@ -4868,126 +4791,6 @@
    ]
   },
   {
-   "key": "solar_panel|generic|nomodel|180w|12v|mono",
-   "cls": "solar_panel",
-   "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 180,
-    "unit": "W",
-    "voltage": 12,
-    "topology": "mono"
-   },
-   "price": {
-    "n": 1,
-    "median": 54000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 300,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "Mono Crystal Solar Panel 180W 12V/18v",
-     "price": 54000,
-     "unit": 300,
-     "url": "https://www.jumia.com.ng/generic-mono-crystal-solar-panel-180w-12v18v-419742824.html",
-     "sku": "GE779GP7BN9SNNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "solar_panel|foresolar|nomodel|150w|nov|mono",
-   "cls": "solar_panel",
-   "spec": {
-    "brand": "foresolar",
-    "model_line": null,
-    "rating": 150,
-    "unit": "W",
-    "voltage": null,
-    "topology": "mono"
-   },
-   "price": {
-    "n": 1,
-    "median": 84950,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 566.33,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "foresolar"
-   ],
-   "receipts": [
-    {
-     "name": "150Watts Monocrystalline Solar Panels",
-     "price": 84950,
-     "unit": 566.33,
-     "url": "https://www.jumia.com.ng/foresolar-150watts-monocrystalline-solar-panels-59347326.html",
-     "sku": "FO063OT114WE3NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
-   "key": "charge_ctrl|generic|nomodel|30a|12v|notopo",
-   "cls": "charge_ctrl",
-   "spec": {
-    "brand": "generic",
-    "model_line": null,
-    "rating": 30,
-    "unit": "A",
-    "voltage": 12,
-    "topology": null
-   },
-   "price": {
-    "n": 1,
-    "median": 13500,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 450,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic"
-   ],
-   "receipts": [
-    {
-     "name": "30A 12v Solar Charge Controller",
-     "price": 13500,
-     "unit": 450,
-     "url": "https://www.jumia.com.ng/30a-12v-solar-charge-controller-generic-mpg11476339.html",
-     "sku": "GE779GP85OCEWNAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
-  },
-  {
    "key": "charge_ctrl|generic|nomodel|60a|12v|pwm",
    "cls": "charge_ctrl",
    "spec": {
@@ -5026,46 +4829,6 @@
      "basis": "asking_price"
     }
    ]
-  },
-  {
-   "key": "solar_panel|sunshine|nomodel|150w|12v|mono",
-   "cls": "solar_panel",
-   "spec": {
-    "brand": "sunshine",
-    "model_line": null,
-    "rating": 150,
-    "unit": "W",
-    "voltage": 12,
-    "topology": "mono"
-   },
-   "price": {
-    "n": 1,
-    "median": 58200,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 1,
-    "median": 388,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "sunshine"
-   ],
-   "receipts": [
-    {
-     "name": "150Watts 12V Monocrystalline Solar Panels",
-     "price": 58200,
-     "unit": 388,
-     "url": "https://www.jumia.com.ng/sunshine-150watts-12v-monocrystalline-solar-panels-401669921.html",
-     "sku": "SU407GP6TVY82NAFAMZ",
-     "channel": "online_retail",
-     "basis": "asking_price"
-    }
-   ]
   }
  ],
  "cohorts": [
@@ -5079,18 +4842,18 @@
     "topology": null
    },
    "price": {
-    "n": 4,
-    "median": 44000,
+    "n": 6,
+    "median": 43000,
     "p25": null,
     "p75": null,
-    "confidence": "listings"
+    "confidence": "median"
    },
    "normalized": {
-    "n": 4,
-    "median": 22000,
+    "n": 6,
+    "median": 21500,
     "p25": null,
     "p75": null,
-    "confidence": "listings"
+    "confidence": "median"
    },
    "brands": [
     "generic"
@@ -5133,21 +4896,22 @@
     "topology": null
    },
    "price": {
-    "n": 8,
-    "median": 34000,
-    "p25": null,
-    "p75": null,
-    "confidence": "median"
+    "n": 10,
+    "median": 34500,
+    "p25": 33900,
+    "p75": 39500,
+    "confidence": "band"
    },
    "normalized": {
-    "n": 8,
-    "median": 34000,
-    "p25": null,
-    "p75": null,
-    "confidence": "median"
+    "n": 10,
+    "median": 34500,
+    "p25": 33900,
+    "p75": 39500,
+    "confidence": "band"
    },
    "brands": [
-    "generic"
+    "generic",
+    "solar power"
    ]
   },
   {
@@ -5178,6 +4942,34 @@
    ]
   },
   {
+   "key": "inverter|1kVA|12V|pure_sine",
+   "cls": "inverter",
+   "spec": {
+    "rating": 1,
+    "unit": "kVA",
+    "voltage": 12,
+    "topology": "pure_sine"
+   },
+   "price": {
+    "n": 5,
+    "median": 45000,
+    "p25": null,
+    "p75": null,
+    "confidence": "median"
+   },
+   "normalized": {
+    "n": 5,
+    "median": 45000,
+    "p25": null,
+    "p75": null,
+    "confidence": "median"
+   },
+   "brands": [
+    "generic",
+    "jongfa"
+   ]
+  },
+  {
    "key": "inverter|3kVA|nov|notopo",
    "cls": "inverter",
    "spec": {
@@ -5188,14 +4980,14 @@
    },
    "price": {
     "n": 8,
-    "median": 56700,
+    "median": 55250,
     "p25": null,
     "p75": null,
     "confidence": "median"
    },
    "normalized": {
     "n": 8,
-    "median": 18900,
+    "median": 18416.67,
     "p25": null,
     "p75": null,
     "confidence": "median"
@@ -5203,34 +4995,6 @@
    "brands": [
     "generic",
     "suoer"
-   ]
-  },
-  {
-   "key": "inverter|1kVA|12V|pure_sine",
-   "cls": "inverter",
-   "spec": {
-    "rating": 1,
-    "unit": "kVA",
-    "voltage": 12,
-    "topology": "pure_sine"
-   },
-   "price": {
-    "n": 3,
-    "median": 45000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 3,
-    "median": 45000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "generic",
-    "jongfa"
    ]
   },
   {
@@ -5243,18 +5007,18 @@
     "topology": null
    },
    "price": {
-    "n": 4,
-    "median": 78500,
+    "n": 5,
+    "median": 84000,
     "p25": null,
     "p75": null,
-    "confidence": "listings"
+    "confidence": "median"
    },
    "normalized": {
-    "n": 4,
-    "median": 19625,
+    "n": 5,
+    "median": 21000,
     "p25": null,
     "p75": null,
-    "confidence": "listings"
+    "confidence": "median"
    },
    "brands": [
     "generic"
@@ -5270,14 +5034,14 @@
     "topology": null
    },
    "price": {
-    "n": 4,
+    "n": 3,
     "median": 26000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
-    "n": 4,
+    "n": 3,
     "median": 17333.33,
     "p25": null,
     "p75": null,
@@ -5288,34 +5052,60 @@
    ]
   },
   {
-   "key": "generator|4.5kVA|nov|notopo",
-   "cls": "generator",
+   "key": "inverter|4.2kVA|24V|hybrid",
+   "cls": "inverter",
    "spec": {
-    "rating": 4.5,
+    "rating": 4.2,
     "unit": "kVA",
-    "voltage": null,
-    "topology": null
+    "voltage": 24,
+    "topology": "hybrid"
    },
    "price": {
-    "n": 40,
-    "median": 320000,
-    "p25": 250000,
-    "p75": 355000,
-    "confidence": "band"
+    "n": 3,
+    "median": 480000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
    },
    "normalized": {
-    "n": 40,
-    "median": 71111.11,
-    "p25": 55555.56,
-    "p75": 78888.89,
-    "confidence": "band"
+    "n": 3,
+    "median": 114285.71,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
    },
    "brands": [
-    "elepaq",
-    "kemage",
-    "parsun",
-    "senwei",
-    "sumec firman"
+    "luxsun",
+    "sako",
+    "sun"
+   ]
+  },
+  {
+   "key": "inverter|10kVA|48V|hybrid",
+   "cls": "inverter",
+   "spec": {
+    "rating": 10,
+    "unit": "kVA",
+    "voltage": 48,
+    "topology": "hybrid"
+   },
+   "price": {
+    "n": 3,
+    "median": 1660000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "normalized": {
+    "n": 3,
+    "median": 166000,
+    "p25": null,
+    "p75": null,
+    "confidence": "listings"
+   },
+   "brands": [
+    "blue power",
+    "generic"
    ]
   },
   {
@@ -5328,24 +5118,22 @@
     "topology": null
    },
    "price": {
-    "n": 8,
-    "median": 354995,
+    "n": 3,
+    "median": 424999,
     "p25": null,
     "p75": null,
-    "confidence": "median"
+    "confidence": "listings"
    },
    "normalized": {
-    "n": 8,
-    "median": 101427.14,
+    "n": 3,
+    "median": 121428.29,
     "p25": null,
     "p75": null,
-    "confidence": "median"
+    "confidence": "listings"
    },
    "brands": [
     "elepaq",
-    "kemage",
-    "senwei",
-    "sumec firman"
+    "kemage"
    ]
   },
   {
@@ -5358,26 +5146,58 @@
     "topology": null
    },
    "price": {
-    "n": 16,
-    "median": 499500,
-    "p25": 485000,
-    "p75": 530000,
+    "n": 15,
+    "median": 530000,
+    "p25": 520000,
+    "p75": 575000,
     "confidence": "band"
    },
    "normalized": {
-    "n": 16,
-    "median": 90818.18,
-    "p25": 88181.82,
-    "p75": 96363.64,
+    "n": 15,
+    "median": 96363.64,
+    "p25": 94545.45,
+    "p75": 104545.45,
     "confidence": "band"
    },
    "brands": [
     "elepaq",
     "firman",
-    "ipower",
-    "kemage",
+    "lutian",
     "maxmech",
     "peak",
+    "sumec",
+    "sumec firman"
+   ]
+  },
+  {
+   "key": "generator|4.5kVA|nov|notopo",
+   "cls": "generator",
+   "spec": {
+    "rating": 4.5,
+    "unit": "kVA",
+    "voltage": null,
+    "topology": null
+   },
+   "price": {
+    "n": 34,
+    "median": 400000,
+    "p25": 350000,
+    "p75": 450000,
+    "confidence": "band"
+   },
+   "normalized": {
+    "n": 34,
+    "median": 88888.89,
+    "p25": 77777.78,
+    "p75": 100000,
+    "confidence": "band"
+   },
+   "brands": [
+    "elepaq",
+    "kemage",
+    "parsun",
+    "senwei",
+    "sumec",
     "sumec firman"
    ]
   },
@@ -5405,65 +5225,9 @@
     "confidence": "median"
    },
    "brands": [
-    "elepaq",
     "lutian",
+    "peak power",
     "sumec firman"
-   ]
-  },
-  {
-   "key": "generator|10kVA|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "rating": 10,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 3,
-    "median": 900000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 3,
-    "median": 90000,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq",
-    "sumec firman"
-   ]
-  },
-  {
-   "key": "generator|5kVA|nov|notopo",
-   "cls": "generator",
-   "spec": {
-    "rating": 5,
-    "unit": "kVA",
-    "voltage": null,
-    "topology": null
-   },
-   "price": {
-    "n": 3,
-    "median": 431995,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "normalized": {
-    "n": 3,
-    "median": 86399,
-    "p25": null,
-    "p75": null,
-    "confidence": "listings"
-   },
-   "brands": [
-    "elepaq",
-    "senwei"
    ]
   },
   {
@@ -5477,14 +5241,14 @@
    },
    "price": {
     "n": 4,
-    "median": 800000,
+    "median": 925000,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
     "n": 4,
-    "median": 66666.67,
+    "median": 77083.33,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -5492,6 +5256,7 @@
    "brands": [
     "elepaq",
     "lutian",
+    "sumec",
     "sumec firman"
    ]
   },
@@ -5505,15 +5270,15 @@
     "topology": null
    },
    "price": {
-    "n": 3,
-    "median": 394999,
+    "n": 4,
+    "median": 414999.5,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
-    "n": 3,
-    "median": 157999.6,
+    "n": 4,
+    "median": 165999.8,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -5521,7 +5286,8 @@
    "brands": [
     "elepaq",
     "firman",
-    "maxi"
+    "maxi",
+    "sumec"
    ]
   }
  ],
@@ -5529,45 +5295,48 @@
   {
    "key": "inverter",
    "price": {
-    "n": 74,
-    "median": 57950,
+    "n": 84,
+    "median": 57850,
     "p25": 43000,
-    "p75": 400000,
+    "p75": 378000,
     "confidence": "band"
    },
    "normalized": {
-    "n": 74,
-    "median": 33616.67,
+    "n": 84,
+    "median": 33900,
     "p25": 19533.33,
-    "p75": 105000,
+    "p75": 104166.67,
     "confidence": "band"
    },
    "brands": [
     "afriipower",
     "blue gate",
+    "blue power",
     "cworth energy",
     "felicity solar",
     "generic",
     "hiconic",
     "ipowerplus",
     "jongfa",
-    "luminous",
+    "luxsun",
     "mopower",
     "sako",
+    "solar power",
+    "sun",
     "suoer"
    ]
   },
   {
    "key": "battery",
    "price": {
-    "n": 7,
-    "median": 580000,
+    "n": 8,
+    "median": 570224.5,
     "p25": null,
     "p75": null,
     "confidence": "median"
    },
    "normalized": {
-    "n": 7,
+    "n": 8,
     "median": 177499.58,
     "p25": null,
     "p75": null,
@@ -5576,6 +5345,7 @@
    "brands": [
     "cworth energy",
     "deye",
+    "felicity solar",
     "genus",
     "luxsun",
     "safepower",
@@ -5583,17 +5353,40 @@
    ]
   },
   {
+   "key": "solar_panel",
+   "price": {
+    "n": 5,
+    "median": 85000,
+    "p25": null,
+    "p75": null,
+    "confidence": "median"
+   },
+   "normalized": {
+    "n": 5,
+    "median": 650,
+    "p25": null,
+    "p75": null,
+    "confidence": "median"
+   },
+   "brands": [
+    "ecoflow",
+    "generic",
+    "sec energy storage",
+    "sunfit"
+   ]
+  },
+  {
    "key": "charge_ctrl",
    "price": {
-    "n": 3,
-    "median": 45000,
+    "n": 4,
+    "median": 31999.5,
     "p25": null,
     "p75": null,
     "confidence": "listings"
    },
    "normalized": {
-    "n": 3,
-    "median": 750,
+    "n": 4,
+    "median": 691.65,
     "p25": null,
     "p75": null,
     "confidence": "listings"
@@ -5604,49 +5397,24 @@
    ]
   },
   {
-   "key": "solar_panel",
-   "price": {
-    "n": 13,
-    "median": 65000,
-    "p25": 58000,
-    "p75": 75000,
-    "confidence": "band"
-   },
-   "normalized": {
-    "n": 13,
-    "median": 388,
-    "p25": 312.5,
-    "p75": 566.33,
-    "confidence": "band"
-   },
-   "brands": [
-    "foresolar",
-    "generic",
-    "sec energy storage",
-    "sunfit",
-    "sunshine"
-   ]
-  },
-  {
    "key": "generator",
    "price": {
-    "n": 100,
-    "median": 397500,
-    "p25": 309500,
-    "p75": 530000,
+    "n": 82,
+    "median": 491000,
+    "p25": 400000,
+    "p75": 795000,
     "confidence": "band"
    },
    "normalized": {
-    "n": 100,
-    "median": 83216.78,
-    "p25": 66622.22,
-    "p75": 100000,
+    "n": 82,
+    "median": 94545.45,
+    "p25": 77777.78,
+    "p75": 111111.11,
     "confidence": "band"
    },
    "brands": [
     "elepaq",
     "firman",
-    "ipower",
     "kemage",
     "lutian",
     "maxi",
